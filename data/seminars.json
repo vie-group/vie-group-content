@@ -26,7 +26,9 @@
     "title": "TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs",
     "abstract": "",
     "links": {
-      "paper": "https://arxiv.org/abs/2512.14698"
+      "paper": "https://arxiv.org/abs/2512.14698",
+      "slides": "assets/seminars/2026/2026-11-06-timelens-rethinking-video-temporal-grounding-with-multimodal-llms/slides.pptx",
+      "image": "assets/seminars/2026/2026-11-06-timelens-rethinking-video-temporal-grounding-with-multimodal-llms/image.png"
     },
     "tags": [
       "Video Temporal Grounding"
