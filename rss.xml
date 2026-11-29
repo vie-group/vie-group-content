@@ -16,6 +16,15 @@
       <category>seminar</category>
     </item>
     <item>
+      <title>Seminar: TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-11-06-timelens-rethinking-video-temporal-grounding-with-multimodal-llms</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Jiangtao Wu</description>
+      <category>seminar</category>
+      <category>Video Temporal Grounding</category>
+    </item>
+    <item>
       <title>Seminar: An Expert-Level Generalist AI for Abdominal CT Diagnosis</title>
       <link>https://www.vie.group/presentation/</link>
       <guid isPermaLink="false">seminar:2026-11-05-an-expert-level-generalist-ai-for-abdominal-ct-diagnosis</guid>
@@ -527,14 +536,6 @@
       <guid isPermaLink="false">seminar:2023-04-14-segment-anything</guid>
       <pubDate>Fri, 14 Apr 2023 12:00:00 GMT</pubDate>
       <description>Chao Liu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: FineDiving: A Fine-grained Dataset for Procedure-aware Action Quality Assessment</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-04-07-finediving-a-fine-grained-dataset-for-procedure-aware-action-quality-assessment</guid>
-      <pubDate>Fri, 07 Apr 2023 12:00:00 GMT</pubDate>
-      <description>Qiyue Li</description>
       <category>seminar</category>
     </item>
   </channel>
