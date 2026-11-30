@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-11-30-tiqa-human-aligned-perceptual-text-quality-assessment-in-generated-images",
+    "date": "2026-11-30",
+    "speaker": "Gefei Chen",
+    "title": "TIQA: Human-Aligned Perceptual Text Quality Assessment in Generated Images",
+    "abstract": "",
+    "links": {
+      "paper": "https://arxiv.org/pdf/2603.07119",
+      "slides": "assets/seminars/2026/2026-11-30-tiqa-human-aligned-perceptual-text-quality-assessment-in-generated-images/slides.pptx",
+      "image": "assets/seminars/2026/2026-11-30-tiqa-human-aligned-perceptual-text-quality-assessment-in-generated-images/image.jpg"
+    },
+    "tags": [],
+    "source": {
+      "type": "github-issue",
+      "repository": "vie-group/vie-group-content",
+      "issueNumber": 56,
+      "issueUrl": "https://github.com/vie-group/vie-group-content/issues/56",
+      "author": "frank3215"
+    }
+  },
+  {
     "id": "2026-11-27-surgvidlm-towards-multi-grained-video-understanding-with-large-language-model-in",
     "date": "2026-11-27",
     "speaker": "Qiyue Li",
