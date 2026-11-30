@@ -5,8 +5,16 @@
     <link>https://www.vie.group</link>
     <description>VIE focuses on computer vision and image/video quality assessment. Current topics include visual inference, visual quality evaluation, medical image analysis, amodal perception, action understanding, and robust learning.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://vie-group.github.io/vie-group-content/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Seminar: CRONOS: Continuous time reconstruction for 4D medical longitudinal series</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-11-30-cronos-continuous-time-reconstruction-for-4d-medical-longitudinal-series</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>李文静</description>
+      <category>seminar</category>
+    </item>
     <item>
       <title>Seminar: SurgVidLM: Towards Multi-grained Video Understanding with Large Language Model in Robot-assisted Surgery</title>
       <link>https://www.vie.group/presentation/</link>
@@ -528,14 +536,6 @@
       <guid isPermaLink="false">seminar:2023-04-21-sibling-attack-rethinking-transferable-adversarial-attacks-against-face-recognit</guid>
       <pubDate>Fri, 21 Apr 2023 12:00:00 GMT</pubDate>
       <description>Yujia Liu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Image Quality Assessment using Semi-Supervised Representation Learning</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-04-14-image-quality-assessment-using-semi-supervised-representation-learning</guid>
-      <pubDate>Fri, 14 Apr 2023 12:00:00 GMT</pubDate>
-      <description>Yan Zhong</description>
       <category>seminar</category>
     </item>
   </channel>
