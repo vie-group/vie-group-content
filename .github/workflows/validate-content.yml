@@ -29,6 +29,8 @@ jobs:
         with:
           node-version: 22
       - if: steps.duplicate-automation-pr.outputs.skip != 'true'
+        run: npm test
+      - if: steps.duplicate-automation-pr.outputs.skip != 'true'
         run: npm run build:rss
       - if: steps.duplicate-automation-pr.outputs.skip != 'true'
         run: npm run validate

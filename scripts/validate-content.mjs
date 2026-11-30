@@ -113,11 +113,34 @@ for (const item of publications) {
 
 const seminars = data["data/seminars.json"];
 checkUnique(seminars, "seminar");
+const seminarIds = new Set(seminars.map((item) => item.id));
 for (const item of seminars) {
   requireString(item, "title", "seminar");
   requireString(item, "speaker", "seminar");
   if (!isIsoDate(item.date)) fail(`seminar ${item.id} must use YYYY-MM-DD date.`);
+  if (!item.id.startsWith(`${item.date}-`)) fail(`seminar ${item.id} id must start with its current date.`);
+  if (item.previousIds !== undefined) {
+    if (!Array.isArray(item.previousIds)) fail(`seminar ${item.id} previousIds must be an array.`);
+    for (const id of item.previousIds) {
+      if (typeof id !== "string" || !/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/.test(id)) {
+        fail(`seminar ${item.id} has invalid previous id: ${id}`);
+      }
+      if (seminarIds.has(id)) fail(`seminar has duplicate current/previous id: ${id}`);
+      seminarIds.add(id);
+    }
+  }
   checkLinksObject(item.links, `seminar ${item.id}`);
+  if (item.assetAliases !== undefined) {
+    if (!item.assetAliases || typeof item.assetAliases !== "object" || Array.isArray(item.assetAliases)) {
+      fail(`seminar ${item.id} assetAliases must be an object.`);
+    }
+    const retained = new Set(Object.values(item.links || {}));
+    for (const [from, to] of Object.entries(item.assetAliases)) {
+      if (!from.startsWith("assets/seminars/") || typeof to !== "string" || !retained.has(to)) {
+        fail(`seminar ${item.id} has invalid or stale asset alias: ${from}`);
+      }
+    }
+  }
   if (item.source) {
     if (typeof item.source !== "object") fail(`seminar ${item.id} source must be an object.`);
     if (item.source.repository && typeof item.source.repository !== "string") {

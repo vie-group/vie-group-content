@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile, appendFile, rm } from "node:fs/promises";
 import { processImageAttachment } from "./image-processing.mjs";
+import { normalizeLabel } from "./issue-labels.mjs";
 
 const groups = ["faculty", "current", "alumni"];
 const attachmentContentTypes = new Map([
@@ -9,12 +10,6 @@ const attachmentContentTypes = new Map([
   ["image/svg+xml", ".svg"],
   ["image/webp", ".webp"]
 ]);
-
-function normalizeLabel(value) {
-  return String(value || "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
-}
 
 function cleanValue(value) {
   const cleaned = String(value || "")

@@ -9,8 +9,11 @@ body:
         使用此表单编辑一条组会记录。
         Use this form to edit one seminar record.
 
-        Original Seminar ID / 原始编号用于定位记录，即使 Date / 日期或 Title / 标题变化也不要修改。
-        Original Seminar ID identifies the record and stays stable even if Date or Title changes.
+        Original Seminar ID / 原始编号用于定位当前记录，请保持此输入值不变。
+        Keep the Original Seminar ID input unchanged so the workflow can find the current record.
+
+        修改 Date / 日期后，workflow 会同步更新存储的组会编号、本仓库附件的年份目录、组会目录以及文件名中的旧组会日期，并清理迁移后的旧目录。无需手动修改附件链接或重新上传。
+        Changing Date updates the stored seminar id, local attachment year/directory, and old seminar dates in filenames, then removes migrated directories. Keep the existing attachment links; no re-upload is needed.
 
         Date / 日期、Speaker / 报告人、Title / 标题为必填项。可选 URL 字段表示最终希望保留的完整值；留空表示清除。
         Date, Speaker, and Title are required. Optional URL fields are the full desired final values; leave an optional URL blank to clear it.

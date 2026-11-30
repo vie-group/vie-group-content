@@ -67,19 +67,19 @@ jobs:
 
           route="none"
           request_label=""
-          if has_label "team-edit" || [[ "$title" == "[Edit Team]"* ]]; then
+          if has_label "team-edit" || [[ "$title" == "[Edit Team]"* || "$title" == "[编辑团队]"* ]]; then
             route="team-edit"
             request_label="team edit"
-          elif has_label "publication-edit" || [[ "$title" == "[Edit Publication]"* ]]; then
+          elif has_label "publication-edit" || [[ "$title" == "[Edit Publication]"* || "$title" == "[编辑论文]"* ]]; then
             route="publication-edit"
             request_label="publication edit"
-          elif has_label "seminar-delete" || [[ "$title" == "[Delete Seminar]"* ]]; then
+          elif has_label "seminar-delete" || [[ "$title" == "[Delete Seminar]"* || "$title" == "[删除组会]"* ]]; then
             route="seminar-delete"
             request_label="seminar delete"
-          elif has_label "seminar-edit" || [[ "$title" == "[Edit Seminar]"* ]]; then
+          elif has_label "seminar-edit" || [[ "$title" == "[Edit Seminar]"* || "$title" == "[编辑组会]"* ]]; then
             route="seminar-edit"
             request_label="seminar edit"
-          elif has_label "seminar-submission" || [[ "$title" == "[Seminar]"* ]]; then
+          elif has_label "seminar-submission" || [[ "$title" == "[Seminar]"* || "$title" == "[组会]"* ]]; then
             route="seminar-submission"
             request_label="seminar submission"
           fi
@@ -322,7 +322,7 @@ jobs:
 
               original_repository="$GITHUB_REPOSITORY"
               if [ -n "${requested_id}" ]; then
-                source_repository="$(REQUESTED_ID="$requested_id" node -e 'const fs=require("fs"); const id=process.env.REQUESTED_ID; const items=JSON.parse(fs.readFileSync("data/seminars.json", "utf8")); const item=items.find((entry)=>entry.id===id); process.stdout.write(item?.source?.repository || "");')"
+                source_repository="$(REQUESTED_ID="$requested_id" node -e 'const fs=require("fs"); const id=process.env.REQUESTED_ID; const items=JSON.parse(fs.readFileSync("data/seminars.json", "utf8")); const item=items.find((entry)=>entry.id===id || (entry.previousIds || []).includes(id)); process.stdout.write(item?.source?.repository || "");')"
                 if [ -n "${source_repository}" ]; then
                   original_repository="${source_repository}"
                 fi
@@ -343,7 +343,7 @@ jobs:
                 exit 0
               fi
 
-              is_submission="$(gh api "repos/${original_repository}/issues/${original_issue_number}" --jq '((.labels // []) | map(.name) | index("seminar-submission") != null) or ((.title // "") | startswith("[Seminar]"))')"
+              is_submission="$(gh api "repos/${original_repository}/issues/${original_issue_number}" --jq '((.labels // []) | map(.name) | index("seminar-submission") != null) or ((.title // "") | startswith("[Seminar]") or startswith("[组会]"))')"
               if [ "$is_submission" != "true" ]; then
                 finish_issue "Issue ${original_repository}#${original_issue_number} is not recognized as a seminar submission; no files were changed."
                 exit 0

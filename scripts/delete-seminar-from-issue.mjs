@@ -1,4 +1,6 @@
 import { appendFile, readFile, rm, writeFile } from "node:fs/promises";
+import { matchesSeminarId } from "./seminar-assets.mjs";
+import { normalizeLabel } from "./issue-labels.mjs";
 
 const command = process.argv[2];
 const seminarsPath = "data/seminars.json";
@@ -11,12 +13,6 @@ function slugify(value) {
     .replace(/^-+|-+$/g, "")
     .slice(0, 80);
   return slug || `item-${Date.now()}`;
-}
-
-function normalizeLabel(value) {
-  return String(value || "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
 }
 
 function cleanValue(value) {
@@ -109,17 +105,18 @@ async function deleteSeminar() {
   const deleteFields = parseIssueForm(await readFile(deleteBodyPath, "utf8"));
   const requestedId = seminarIdFrom(deleteFields);
   const originalId = seminarIdFromOriginalIssue(await readFile(originalBodyPath, "utf8"));
-  const id = requestedId || originalId;
-  if (!id) {
+  const requestedOrOriginalId = requestedId || originalId;
+  if (!requestedOrOriginalId) {
     throw new Error("Could not determine seminar id from delete issue or original seminar issue.");
   }
-  if (requestedId && originalId && requestedId !== originalId) {
-    throw new Error(`Delete request seminar id (${requestedId}) does not match original issue seminar id (${originalId}).`);
-  }
-  assertSafeSeminarId(id);
+  assertSafeSeminarId(requestedOrOriginalId);
 
   const items = JSON.parse(await readFile(seminarsPath, "utf8"));
-  const record = items.find((item) => item.id === id);
+  const record = items.find((item) => matchesSeminarId(item, requestedOrOriginalId));
+  const id = record?.id || requestedOrOriginalId;
+  if (requestedId && originalId && requestedId !== originalId && !(record && matchesSeminarId(record, originalId))) {
+    throw new Error(`Delete request seminar id (${requestedId}) does not match original issue seminar id (${originalId}).`);
+  }
   if (!record) {
     await writeOutput("id", id);
     await writeOutput("title", id);

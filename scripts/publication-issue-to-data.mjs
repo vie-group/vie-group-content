@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile, appendFile, rm } from "node:fs/promises";
+import { normalizeLabel } from "./issue-labels.mjs";
 
 const attachmentContentTypes = new Map([
   ["application/pdf", ".pdf"],
@@ -20,12 +21,6 @@ const defaultAttachmentExtensions = {
   poster: ".pdf",
   slide: ".pptx"
 };
-
-function normalizeLabel(value) {
-  return String(value || "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
-}
 
 function cleanValue(value) {
   const cleaned = String(value || "")

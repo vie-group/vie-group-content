@@ -15,6 +15,9 @@ The public website's `edit-publication/` page opens pre-filled publication edit 
 公开网站的 `edit-team/` 页面会在本仓库中打开预填好的团队编辑 Issue。
 The public website's `edit-team/` page opens pre-filled team edit issues in this repository.
 
+网站生成的 Issue 标题、字段标题、操作说明和附件提示会跟随网页当前选择的 EN/中文。解析器兼容英文、纯中文和中英双语字段标题；姓名、论文标题、链接、JSON 字段名及固定选项值保持原值。
+Website-generated Issue titles, headings, instructions, and attachment hints follow the current EN/Chinese selection. Parsers accept English, Chinese, and bilingual headings without changing submitted metadata, JSON keys, or enum values.
+
 内容修改 workflow 只处理被识别为 `vie-group` 组织成员打开的 Issue；对于 GitHub 因私有成员身份将组织 Owner 显示为 `CONTRIBUTOR` 的情况，也允许仓库 admin 作为兜底。外部用户和非 admin 外部协作者的请求会被关闭且不会修改数据。
 The content-changing issue workflow only processes issues opened by recognized `vie-group` organization members, with a repository-admin fallback for organization owners whose private membership is reported by GitHub as `CONTRIBUTOR`. External users and non-admin external collaborators are closed without changing data.
 

@@ -126,7 +126,9 @@ Preferred path:
 6. On the GitHub issue page, drag a replacement file into the matching attachment section when replacing image, paper, or slides.
 7. Submit the issue.
 
-The `seminar-edit` workflow treats the issue as the complete desired final record for that seminar. `Original Seminar ID` remains stable even if date or title changes. Attachments override matching URL fields and are copied into `assets/seminars/<year>/<seminar-id>/`.
+The `seminar-edit` workflow treats the issue as the complete desired final record for that seminar. Keep the `Original Seminar ID` input unchanged to identify the current record. Changing the date updates the stored ID's date prefix, migrates local attachments to `assets/seminars/<new-year>/<new-id>/`, replaces old seminar date tokens in filenames (YYYY-MM-DD, YYYY_MM_DD, YYYYMMDD), and rewrites all material links. The title suffix stays stable when the title is edited. Entire directories owned only by this seminar are moved, including unreferenced files; shared assets are copied so other seminars keep working. Filename or record-ID conflicts fail before any migration.
+
+Previous IDs and asset paths are retained only as lookup aliases for old edit links and Issue retries; migrated files are not duplicated in their old directories. Deletion still verifies the original submission Issue. Reopening an already edited submission cannot recreate or roll back the record. External URLs, legacy `media/` assets in the website repository, document contents, and historical GitHub Issue text are not renamed.
 
 Unlike seminar deletion, editing is not limited to the original submitter. The workflow processes issues opened by recognized `vie-group` organization members, with a repository-admin fallback for organization owners whose private membership is reported by GitHub as `CONTRIBUTOR`.
 

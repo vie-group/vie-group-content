@@ -1,5 +1,7 @@
 import { access, mkdir, readFile, writeFile, appendFile, rm } from "node:fs/promises";
 import { generateDocumentCover, processImageAttachment } from "./image-processing.mjs";
+import { matchesSeminarId, migrateSeminarAssets, seminarAssetPath, seminarIdForDate } from "./seminar-assets.mjs";
+import { normalizeLabel } from "./issue-labels.mjs";
 
 const command = process.argv[2];
 const attachmentContentTypes = new Map([
@@ -41,12 +43,6 @@ function splitTags(value) {
     .split(",")
     .map((tag) => tag.trim())
     .filter(Boolean);
-}
-
-function normalizeLabel(value) {
-  return String(value || "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
 }
 
 function cleanValue(value) {
@@ -194,10 +190,13 @@ async function ensureSeminarCoverImage(links, record) {
   return links;
 }
 
-async function pruneReplacedOwnedLinks(existing, nextLinks) {
-  const retained = new Set(Object.values(nextLinks || {}).filter(Boolean).map((value) => String(value).replace(/^\/+/, "")));
+async function pruneReplacedOwnedLinks(existing, nextLinks, items = []) {
+  const retained = new Set([
+    ...Object.values(nextLinks || {}),
+    ...items.filter((item) => item.id !== existing.id).flatMap((item) => Object.values(item.links || {}))
+  ].filter(Boolean).map((value) => seminarAssetPath(value) || String(value).replace(/^\/+/, "")));
   for (const value of Object.values(existing.links || {})) {
-    const path = String(value || "").replace(/^\/+/, "");
+    const path = seminarAssetPath(value) || String(value || "").replace(/^\/+/, "");
     if (isOwnedSeminarAsset(path, existing.id) && !retained.has(path)) {
       await rm(path, { force: true });
       console.log(`Removed replaced seminar asset: ${path}`);
@@ -277,6 +276,24 @@ async function addSeminarFromIssue() {
 
   const title = field(fields, "Title", true);
   const speaker = field(fields, "Speaker", true);
+  const path = "data/seminars.json";
+  const items = JSON.parse(await readFile(path, "utf8"));
+  const submitted = items.find((item) =>
+    process.env.ISSUE_NUMBER &&
+    String(item.source?.issueNumber) === process.env.ISSUE_NUMBER &&
+    item.source?.repository === (process.env.GITHUB_REPOSITORY || "vie-group/vie-group-content")
+  );
+  const id = `${date}-${slugify(title)}`;
+  if (submitted && (submitted.id !== id || submitted.lastEdit)) {
+    await writeOutput("id", submitted.id);
+    await writeOutput("title", submitted.title);
+    await writeOutput("speaker", submitted.speaker);
+    console.log(`Submission already processed as ${submitted.id}; use a seminar edit issue to change it.`);
+    return;
+  }
+  if (items.some((item) => item.id !== id && matchesSeminarId(item, id))) {
+    throw new Error(`Seminar id is reserved by a previous date edit: ${id}`);
+  }
   const rawLinks = {};
   for (const [key, label, attachmentLabel] of [
     ["image", "Image URL", "Image Attachment"],
@@ -289,7 +306,6 @@ async function addSeminarFromIssue() {
     if (value) rawLinks[key] = value;
   }
 
-  const id = `${date}-${slugify(title)}`;
   let links = await localizeAttachmentLinks(rawLinks, { date, id });
   links = await ensureSeminarCoverImage(links, { date, id });
   const source =
@@ -303,8 +319,6 @@ async function addSeminarFromIssue() {
         }
       : null;
 
-  const path = "data/seminars.json";
-  const items = JSON.parse(await readFile(path, "utf8"));
   const existing = items.find((item) => item.id === id);
   if (existing && process.env.ISSUE_AUTHOR) {
     if (!existing.source?.author) {
@@ -363,16 +377,25 @@ async function editSeminarFromIssue() {
 
   const path = "data/seminars.json";
   const items = JSON.parse(await readFile(path, "utf8"));
-  const index = items.findIndex((item) => item.id === id);
+  const index = items.findIndex((item) => matchesSeminarId(item, id));
   if (index < 0) throw new Error(`Seminar not found: ${id}`);
 
   const existing = items[index];
-  let links = await localizeAttachmentLinks(rawLinks, { ...existing, date, id });
-  links = await ensureSeminarCoverImage(links, { ...existing, date, id });
-  await pruneReplacedOwnedLinks(existing, links);
+  const nextId = seminarIdForDate(existing, date);
+  if (items.some((item, itemIndex) => itemIndex !== index && matchesSeminarId(item, nextId))) {
+    throw new Error(`Seminar id already exists or is reserved by a previous edit: ${nextId}`);
+  }
+  const migrated = await migrateSeminarAssets(existing, nextId, date, rawLinks, items);
+  let links = await localizeAttachmentLinks(migrated.links, { ...existing, date, id: nextId });
+  links = await ensureSeminarCoverImage(links, { ...existing, date, id: nextId });
+  await pruneReplacedOwnedLinks({ ...existing, id: nextId, links: migrated.existingLinks }, links, items.filter((_, itemIndex) => itemIndex !== index));
+  const retainedPaths = new Set(Object.values(links).map(seminarAssetPath).filter(Boolean));
+  const assetAliases = Object.fromEntries(Object.entries(migrated.assetAliases).filter(([from, to]) => from !== to && retainedPaths.has(to)));
+  const previousIds = [...new Set([...(existing.previousIds || []), existing.id])].filter((oldId) => oldId !== nextId);
 
   const record = {
     ...existing,
+    id: nextId,
     date,
     speaker,
     title,
@@ -390,6 +413,10 @@ async function editSeminarFromIssue() {
           }
         : existing.lastEdit
   };
+  if (previousIds.length) record.previousIds = previousIds;
+  else delete record.previousIds;
+  if (Object.keys(assetAliases).length) record.assetAliases = assetAliases;
+  else delete record.assetAliases;
 
   items[index] = record;
   const next = items.sort((a, b) => String(b.date).localeCompare(String(a.date)));
