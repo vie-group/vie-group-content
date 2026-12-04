@@ -5,8 +5,16 @@
     <link>https://www.vie.group</link>
     <description>VIE focuses on computer vision and image/video quality assessment. Current topics include visual inference, visual quality evaluation, medical image analysis, amodal perception, action understanding, and robust learning.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://vie-group.github.io/vie-group-content/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Seminar: Motion-Centric Representation Alignment for Video Diffusion Models</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-12-04-motion-centric-representation-alignment-for-video-diffusion-models</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Xueqing Yu</description>
+      <category>seminar</category>
+    </item>
     <item>
       <title>Seminar: CRONOS: Continuous time reconstruction for 4D medical longitudinal series</title>
       <link>https://www.vie.group/presentation/</link>
@@ -529,14 +537,6 @@
       <guid isPermaLink="false">seminar:2023-04-28-pidnet-a-real-time-semantic-segmentation-network-inspired-by-pid-controllers</guid>
       <pubDate>Fri, 28 Apr 2023 12:00:00 GMT</pubDate>
       <description>Ruohua Shi</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Images Speak in Images: A Generalist Painter for In-Context Visual Learning</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-04-28-images-speak-in-images-a-generalist-painter-for-in-context-visual-learning</guid>
-      <pubDate>Fri, 28 Apr 2023 12:00:00 GMT</pubDate>
-      <description>Zhaochen Liu</description>
       <category>seminar</category>
     </item>
   </channel>
