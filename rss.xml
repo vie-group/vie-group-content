@@ -24,6 +24,15 @@
       <category>seminar</category>
     </item>
     <item>
+      <title>Seminar: Beyond Sparse Rewards: A New Benchmark and Structure-Aware Graph  Alignment for Micro-Drama Understanding</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-11-06-beyond-sparse-rewards-a-new-benchmark-and-structure-aware-graph-alignment-for-mi</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Shuyun Lu. Micro-dramas, characterized by ultra-short durations and hyper-dense storylines, pose unique challenges for video understanding that conventional benchmarks fail to address. To bridge this gap, we introduce M-Drama, the first large-scale bilingual benchmark for micro-drama comprehension, featuring over 35K instances across 9,138 clips. Furthermore, while reinforcement learning can enhance VLMs on complex narratives, existing reward metrics often suffer from sparse and superficial signals, failing to capture intricate character identities and temporal structures. We propose SAGA (Structure-Aware Graph Alignment), a novel graph-matching reward function that models narratives as heterogeneous graphs. SAGA computes dense, rigorous rewards via decoupled semantic triplet and structural temporal matching. Extensive experiments on Qwen3-VL-8B-Instruct demonstrate that SAGA outperforms existing baselines, delivering substantial improvements in open-ended accuracy and summary quality, while maintaining competitive out-of-domain generalization. Code is available at https://github.com/qyx1121/MDrama_SAGA.</description>
+      <category>seminar</category>
+      <category>Video Understanding</category>
+    </item>
+    <item>
       <title>Seminar: TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs</title>
       <link>https://www.vie.group/presentation/</link>
       <guid isPermaLink="false">seminar:2026-11-06-timelens-rethinking-video-temporal-grounding-with-multimodal-llms</guid>
@@ -528,14 +537,6 @@
       <guid isPermaLink="false">seminar:2023-04-28-images-speak-in-images-a-generalist-painter-for-in-context-visual-learning</guid>
       <pubDate>Fri, 28 Apr 2023 12:00:00 GMT</pubDate>
       <description>Zhaochen Liu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Sibling-Attack: Rethinking Transferable Adversarial Attacks against Face Recognition</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-04-21-sibling-attack-rethinking-transferable-adversarial-attacks-against-face-recognit</guid>
-      <pubDate>Fri, 21 Apr 2023 12:00:00 GMT</pubDate>
-      <description>Yujia Liu</description>
       <category>seminar</category>
     </item>
   </channel>
