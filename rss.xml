@@ -5,8 +5,16 @@
     <link>https://www.vie.group</link>
     <description>VIE focuses on computer vision and image/video quality assessment. Current topics include visual inference, visual quality evaluation, medical image analysis, amodal perception, action understanding, and robust learning.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://vie-group.github.io/vie-group-content/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Seminar: Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-12-10-reasoning-as-representation-rethinking-visual-reinforcement-learning-in-image-qu</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Gefei Chen</description>
+      <category>seminar</category>
+    </item>
     <item>
       <title>Seminar: Motion-Centric Representation Alignment for Video Diffusion Models</title>
       <link>https://www.vie.group/presentation/</link>
@@ -546,14 +554,6 @@
       <guid isPermaLink="false">seminar:2023-10-11-deep-evidential-regression</guid>
       <pubDate>Wed, 11 Oct 2023 12:00:00 GMT</pubDate>
       <description>Xueqing Yu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: MA-SAM- Modality-agnostic SAM Adaptation for 3D Medical Image Segmentation</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-09-22-ma-sam-modality-agnostic-sam-adaptation-for-3d-medical-image-segmentation</guid>
-      <pubDate>Fri, 22 Sep 2023 12:00:00 GMT</pubDate>
-      <description>Ruohua Shi</description>
       <category>seminar</category>
     </item>
   </channel>
