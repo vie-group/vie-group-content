@@ -7,7 +7,9 @@
     "title": "A 3-Dimensional-Optimized Artificial Imaging Model for the Skin Tumor Burden Assessment of Mycosis Fungoides",
     "venue": "Journal of Investigative Dermatology",
     "note": "Vol. 146, Issue 1, pp. 55-63.e7, 2026",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2026/wang-2026-mycosis-fungoides/pdf.pdf"
+    },
     "tags": []
   },
   {
@@ -44,7 +46,9 @@
     "title": "DermClinical: Clinical-oriented dataset and evaluation for computer-aided dermatological diagnosis",
     "venue": "Neurocomputing",
     "note": "Vol. 659, No. 131811, 2026",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2026/liu-2026-dermclinical/pdf.pdf"
+    },
     "tags": []
   },
   {
@@ -55,7 +59,9 @@
     "title": "Generalizable Blind Image Quality Assessment with Retrieval Augmentation and Contrastive Vision-Text Local Meta-Training",
     "venue": "ACM MM 2026",
     "note": "34th ACM International Conference on Multimedia",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2026/zhong-2026-generalizable-biqa/pdf.pdf"
+    },
     "tags": []
   },
   {
@@ -67,7 +73,8 @@
     "venue": "Osteoarthritis and Cartilage",
     "note": "Online ahead of print, August 2026. DOI: 10.1016/j.joca.2026.08.013",
     "links": {
-      "doi": "https://doi.org/10.1016/j.joca.2026.08.013"
+      "doi": "https://doi.org/10.1016/j.joca.2026.08.013",
+      "pdf": "assets/publications/2026/wang-2026-knee-osteoarthritis/pdf.pdf"
     },
     "tags": []
   },
@@ -79,7 +86,9 @@
     "title": "Adaptive Prompt Learning for Blind Image Quality Assessment with Multi-modal Mixed-datasets Training",
     "venue": "ACM MM 2025",
     "note": "Dublin, Ireland, 2025, pp. 7453-7462",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2025/zhong-2025-adaptive-prompt-biqa/pdf.pdf"
+    },
     "tags": []
   },
   {
@@ -90,7 +99,9 @@
     "title": "DiffAct++: Diffusion Action Segmentation",
     "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
     "note": "Vol. 47, No. 3, pp. 1644-1659, March 2025",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2025/liu-2025-diffact-plus-plus/pdf.pdf"
+    },
     "tags": []
   },
   {
@@ -332,7 +343,9 @@
     "title": "GIN: Generative INvariant Shape Prior for Amodal Instance Segmentation",
     "venue": "IEEE Transactions on Multimedia",
     "note": "Vol. 26, pp. 3924-3936, September 2023",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2023/li-2023-gin/pdf.pdf"
+    },
     "tags": []
   },
   {
@@ -1102,7 +1115,9 @@
     "title": "A 3D Visual Comfort Metric Based on Binocular Asymmetry Factor",
     "venue": "IEEE Fourth International Conference on Multimedia Big Data (BigMM), Xi'an, China",
     "note": "September 2018, pp. 1--4",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2018/feng-qi-2018-a-3d-visual-comfort-metric-based-on-binocular-asymmetry-factor/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Feng Qi, Tingting Jiang, Jian Zhang, Huizhu Jia and Xilin Chen, A 3D Visual Comfort Metric Based on Binocular Asymmetry Factor, IEEE Fourth International Conference on Multimedia Big Data (BigMM), Xi'an, China, September 2018, pp. 1--4.",
     "source": {
@@ -1217,7 +1232,9 @@
     "title": "An Objective Assessment Method Based on Multi-level Factors for Panoramic Videos",
     "venue": "IEEE Visual Communications and Image Processing (VCIP), St. Petersburg, FL, USA",
     "note": "December 2017, pp. 1--4",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2017/shu-yang-2017-an-objective-assessment-method-based-on-multi-level-factors-for-panoramic-videos/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Shu Yang, Junzhe Zhao, Tingting Jiang, Jing Wang, Tariq Rahim, Bo Zhang, Zhaoji Xu, and Zesong Fei, An Objective Assessment Method Based on Multi-level Factors for Panoramic Videos, IEEE Visual Communications and Image Processing (VCIP), St. Petersburg, FL, USA, December 2017, pp. 1--4.",
     "source": {
@@ -1281,7 +1298,9 @@
     "title": "From Image Quality to Patch Quality: An Image-Patch Model for No-Reference Image Quality Assessment",
     "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), New Orleans, LA, USA",
     "note": "March 2017, pp. 1238--1242",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2017/wen-heng-2017-from-image-quality-to-patch-quality-an-image-patch-model-for-no-reference-image-/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Wen Heng, Tingting Jiang, From Image Quality to Patch Quality: An Image-Patch Model for No-Reference Image Quality Assessment, IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), New Orleans, LA, USA, March 2017, pp. 1238--1242.",
     "source": {
@@ -1300,7 +1319,9 @@
     "title": "International",
     "venue": "IEEE Workshop on Multimedia Services and Technologies for E-health (MUST-EH), Hong Kong, China",
     "note": "July 2017, pp. 115--120",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2017/zhiwei-fan-2017-international/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Zhiwei Fan, Congliang Chen, and Tingting Jiang, A Semi-Automatic Editing Method for Surgery Videos, International IEEE Workshop on Multimedia Services and Technologies for E-health (MUST-EH), Hong Kong, China, July 2017, pp. 115--120.",
     "source": {
@@ -1319,7 +1340,9 @@
     "title": "Thematic Workshop of",
     "venue": "ACM International Conference on Multimedia (ACM MMw), Mountain View, CA, USA",
     "note": "October 2017, pp. 520--528",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2017/wen-heng-2017-thematic-workshop-of/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Wen Heng, Tingting Jiang, Surveillance Video Quality Assessment Based on Face Recognition, Thematic Workshop of ACM International Conference on Multimedia (ACM MMw), Mountain View, CA, USA, October 2017, pp. 520--528.",
     "source": {
@@ -1471,7 +1494,9 @@
     "title": "First-Person Multiple Object Tracking in Complex Traffic Scenes",
     "venue": "International Conference on Image Processing (ICIP), Paris, France",
     "note": "October 2014, pp. 2343--2347",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2014/tingting-jiang-2014-first-person-multiple-object-tracking-in-complex-traffic-scenes/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Tingting Jiang, Zhao Zhang, Yuansheng Xu, Yichong Bai, and Yizhou Wang, First-Person Multiple Object Tracking in Complex Traffic Scenes, International Conference on Image Processing (ICIP), Paris, France, October 2014, pp. 2343--2347.",
     "source": {
@@ -1511,7 +1536,9 @@
     "title": "September 2014",
     "venue": "pp. 226--231",
     "note": "",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2014/zhiwei-fan-2014-september-2014/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Zhiwei Fan, Tingting Jiang, Subjective Quality Assessment of Mobile 3D Videos, International Workshop on Quality of Multimedia Experience (QoMEX), Singapore, September 2014, pp. 226--231.",
     "source": {
@@ -1661,7 +1688,9 @@
     "title": "Novel Spatio-Temporal Structural Information Based Video Quality Metric",
     "venue": "IEEE Transactions on Circuits and Systems for Video Technology, Vol. 22, No. 7, pp. 989-998",
     "note": "July 2012",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2012/yue-wang-2012-novel-spatio-temporal-structural-information-based-video-quality-metric/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Yue Wang,Tingting Jiang, Siwei Ma, and Wen Gao, Novel Spatio-Temporal Structural Information Based Video Quality Metric, IEEE Transactions on Circuits and Systems for Video Technology, Vol. 22, No. 7, pp. 989-998, July 2012.",
     "source": {
@@ -1806,7 +1835,9 @@
     "title": "November 2011",
     "venue": "pp. 1--4",
     "note": "",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2011/xiaoming-li-2011-november-2011/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Xiaoming Li, Yue Wang, Debin Zhao, Tingting Jiang, and Nan Zhang, Joint Just Noticeable Difference Model Based on Depth Perception for Stereoscopic Images, Visual Communications and Image Processing (VCIP), Tainan, Taiwan, November 2011, pp. 1--4.",
     "source": {
@@ -1909,7 +1940,9 @@
     "title": "December 2010",
     "venue": "pp. 274--277",
     "note": "",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2010/yue-wang-2010-december-2010/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "Yue Wang, Tingting Jiang, Siwei Ma and Wen Gao, Image Quality Assessment Based on Local Orientation Distribution, Picture Coding Symposium (PCS), Nagoya, Japan, December 2010, pp. 274--277.",
     "source": {
@@ -2075,7 +2108,9 @@
     "title": "The Bridge Test for Sampling Narrow Passages with Probabilistic Roadmap Planners",
     "venue": "IEEE International Conference on Robotics and Automation (ICRA), Taipei, Taiwan",
     "note": "September 2003, pp. 4420--4426",
-    "links": {},
+    "links": {
+      "pdf": "assets/publications/2003/david-hsu-2003-the-bridge-test-for-sampling-narrow-passages-with-probabilistic-roadmap-planners/pdf.pdf"
+    },
     "tags": [],
     "rawCitation": "David Hsu, Tingting Jiang, John H. Reif, and Zheng Sun, The Bridge Test for Sampling Narrow Passages with Probabilistic Roadmap Planners, IEEE International Conference on Robotics and Automation (ICRA), Taipei, Taiwan, September 2003, pp. 4420--4426.",
     "source": {
