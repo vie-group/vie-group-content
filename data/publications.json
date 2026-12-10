@@ -18,7 +18,9 @@
     "title": "Beyond Score Changes: Adversarial Attack on No-Reference Image Quality Assessment from Two Perspectives",
     "venue": "IEEE Transactions on Multimedia",
     "note": "Vol. 28, pp. 8810-8824, 2026",
-    "links": {},
+    "links": {
+      "pdf": "https://arxiv.org/pdf/2404.13277"
+    },
     "tags": []
   },
   {
@@ -29,7 +31,9 @@
     "title": "Bone Morphology as a Significant Risk Factor for Anterior Cruciate Ligament Injury",
     "venue": "npj Digital Medicine",
     "note": "Vol. 9, No. 745, 2026",
-    "links": {},
+    "links": {
+      "pdf": "https://www.nature.com/articles/s41746-026-02903-z.pdf"
+    },
     "tags": []
   },
   {
@@ -97,7 +101,9 @@
     "title": "Semi-Supervised Blind Quality Assessment with Confidence-quantifiable Pseudo-label Learning for Authentic Images",
     "venue": "ICML 2025",
     "note": "Vancouver, Canada, PMLR 267, 2025",
-    "links": {},
+    "links": {
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhong25d/zhong25d.pdf"
+    },
     "tags": []
   },
   {
@@ -108,7 +114,9 @@
     "title": "Towards Efficient Foundation Model for Zero-shot Amodal Segmentation",
     "venue": "CVPR 2025",
     "note": "Nashville, TN, USA, June 2025, pp. 20254-20264",
-    "links": {},
+    "links": {
+      "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Towards_Efficient_Foundation_Model_for_Zero-shot_Amodal_Segmentation_CVPR_2025_paper.pdf"
+    },
     "tags": []
   },
   {
@@ -119,7 +127,9 @@
     "title": "ACLNet: A Deep Learning Model for ACL Rupture Classification Combined with Bone Morphology",
     "venue": "MICCAI 2024",
     "note": "Marrakech, Morocco, October 2024, pp. 57-67",
-    "links": {},
+    "links": {
+      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-72086-4_6.pdf"
+    },
     "tags": []
   },
   {
@@ -130,7 +140,9 @@
     "title": "Amodal Segmentation for Laparoscopic Surgery Video Instruments",
     "venue": "ICSI 2024",
     "note": "Huangshan City, China, August 2024",
-    "links": {},
+    "links": {
+      "pdf": "https://arxiv.org/pdf/2408.01067"
+    },
     "tags": []
   },
   {
@@ -167,7 +179,9 @@
     "title": "Causal-IQA: Towards the Generalization of Image Quality Assessment Based on Causal Inference",
     "venue": "ICML 2024",
     "note": "Vienna, Austria, July 2024, pp. 61747-61762",
-    "links": {},
+    "links": {
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhong24e/zhong24e.pdf"
+    },
     "tags": []
   },
   {
@@ -178,7 +192,9 @@
     "title": "Defense Against Adversarial Attacks on No-Reference Image Quality Models with Gradient Norm Regularization",
     "venue": "CVPR 2024",
     "note": "Seattle, WA, USA, June 2024",
-    "links": {},
+    "links": {
+      "pdf": "https://arxiv.org/pdf/2403.11397"
+    },
     "tags": []
   },
   {
@@ -215,7 +231,9 @@
     "title": "Exploring Vulnerabilities of No-Reference Image Quality Assessment Models: A Query-Based Black-Box Method",
     "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
     "note": "Vol. 34, No. 12, pp. 12715-12729, December 2024",
-    "links": {},
+    "links": {
+      "pdf": "https://arxiv.org/pdf/2401.05217"
+    },
     "tags": []
   },
   {
@@ -226,7 +244,9 @@
     "title": "ShapeMamba-EM: Fine-Tuning Foundation Model with Local Shape Descriptors and Mamba Blocks for 3D EM Image Segmentation",
     "venue": "MICCAI 2024",
     "note": "Marrakech, Morocco, October 2024, pp. 731-741",
-    "links": {},
+    "links": {
+      "pdf": "https://arxiv.org/pdf/2408.14114"
+    },
     "tags": []
   },
   {
@@ -251,7 +271,9 @@
     "title": "VIPNet: Combining Viewpoint Information and Shape Priors for Instant Multi-view 3D Reconstruction",
     "venue": "ACCV 2024",
     "note": "Hanoi, Vietnam, December 2024, pp. 3379-3395",
-    "links": {},
+    "links": {
+      "pdf": "https://openaccess.thecvf.com/content/ACCV2024/papers/Ye_VIPNet_Combining_Viewpoint_Information_and_Shape_Priors_for_Instant_Multi-View_ACCV_2024_paper.pdf"
+    },
     "tags": []
   },
   {
