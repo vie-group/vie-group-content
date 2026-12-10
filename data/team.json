@@ -43,6 +43,10 @@
       "role": "Master Student"
     },
     {
+      "name": "Gefei Chen",
+      "role": "Master Student"
+    },
+    {
       "name": "Jiangtao Wu",
       "email": "231220071@smail.nju.edu.cn",
       "image": "assets/team/jiangtao/picture.jpg",
@@ -52,6 +56,10 @@
       "name": "Wenjing Li",
       "email": "2400017835@stu.pku.edu.cn",
       "image": "assets/team/wenjing-li/image.jpg",
+      "role": "Undergraduate Student"
+    },
+    {
+      "name": "Yixuan Sun",
       "role": "Undergraduate Student"
     }
   ],
@@ -160,6 +168,16 @@
       "destination": "Microsoft -> Hulu"
     },
     {
+      "name": "Zhongqian Dong",
+      "year": "2011",
+      "degree": "BS"
+    },
+    {
+      "name": "Wei Zhao",
+      "year": "2011",
+      "degree": "BS"
+    },
+    {
       "name": "Yeji Shen",
       "year": "2016",
       "degree": "BS",
@@ -238,45 +256,52 @@
     {
       "name": "Yan Zhong",
       "email": "zhongyan at stu.pku.edu.cn",
-      "image": "media/image/ZY2_551Rvq0.jpg",
-      "degree": "PhD"
+      "year": "2026",
+      "degree": "PhD",
+      "image": "media/image/ZY2_551Rvq0.jpg"
     },
     {
       "name": "Chao Liu",
       "email": "lchao at stu.pku.edu.cn",
-      "image": "media/image/LC3_HoyrYYl.jpg",
-      "degree": "MS"
+      "year": "2025",
+      "degree": "MS",
+      "image": "media/image/LC3_HoyrYYl.jpg"
     },
     {
       "name": "Weining Ye",
       "email": "YWNing at pku dot edu dot cn",
-      "image": "media/image/YWN_wDrpRvt.jpg",
-      "degree": "MS"
+      "year": "2025",
+      "degree": "MS",
+      "image": "media/image/YWN_wDrpRvt.jpg"
     },
     {
       "name": "Yanfeng Yang",
       "email": "yangyanfeng at pku.edu.cn",
-      "image": "media/image/微信图片_20221027220821_zrcLmZz.jpg",
-      "degree": "MS"
+      "year": "2024",
+      "degree": "MS",
+      "image": "media/image/微信图片_20221027220821_zrcLmZz.jpg"
     },
     {
       "name": "Ruohua Shi",
       "email": "shiruohua at pku dot edu dot cn",
+      "year": "2025",
+      "degree": "PhD",
       "image": "media/image/Ruohua_Shi_YYXZPMm.png",
-      "profileUrl": "media/page/ruohua_x14v64O_uMPdclW_1qdoFqr.html?logo=media/image/Ruohua_Shi_YYXZPMm.png",
-      "degree": "PhD"
+      "profileUrl": "media/page/ruohua_x14v64O_uMPdclW_1qdoFqr.html?logo=media/image/Ruohua_Shi_YYXZPMm.png"
     },
     {
       "name": "Chenxi Yang",
       "email": "yangchenxi at stu.pku.edu.cn",
-      "image": "media/image/微信图片_20210112153817_zoMVj4Z.jpg",
-      "degree": "PhD"
+      "year": "2025",
+      "degree": "PhD",
+      "image": "media/image/微信图片_20210112153817_zoMVj4Z.jpg"
     },
     {
       "name": "Zihao Liu",
       "email": "lzh19961031 at pku.edu.cn",
-      "image": "media/image/微信图片_20191205134046_es24wY6_JXf59zH.png",
-      "degree": "PhD"
+      "year": "2024",
+      "degree": "PhD",
+      "image": "media/image/微信图片_20191205134046_es24wY6_JXf59zH.png"
     }
   ]
 }
