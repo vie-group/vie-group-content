@@ -519,7 +519,7 @@
     "venue": "Asian Conference on Computer Vision (ACCV)",
     "note": "December 2022, pp. 3603-3619",
     "links": {
-      "pdf": "media/pdf/ACCV_2022.pdf"
+      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-26351-4_8.pdf"
     },
     "tags": [],
     "rawCitation": "Wenkang Qin, Rui Xu, Shan Jiang, Tingting Jiang, Lin Luo, PathTR: Context-Aware Memory Transformer for Tumor Localization in Gigapixel Pathology Images, Asian Conference on Computer Vision (ACCV), December 2022, pp. 3603-3619.",
@@ -714,7 +714,7 @@
     "venue": "International Conference On Medical Image Computing and Computer Assisted Intervention (MICCAI)",
     "note": "October 2020, Virtual",
     "links": {
-      "pdf": "media/pdf/Paper617_wn1mj2e.pdf",
+      "pdf": "https://www.jdl.link/doc/2011/20201230_Paper_617.pdf",
       "slide": "media/pdf/Presentation_617.pptx",
       "poster": "media/pdf/Abstract_617.pdf"
     },
@@ -764,7 +764,7 @@
     "venue": "International Conference On Medical Image Computing and Computer Assisted Intervention (MICCAI)",
     "note": "October 2020, Virtual",
     "links": {
-      "pdf": "media/pdf/Paper_618.pdf",
+      "pdf": "https://www.jdl.link/doc/2011/20201230_Paper_618.pdf",
       "slide": "media/pdf/Presentation_618.pptx",
       "poster": "media/pdf/Abstract_618.pdf"
     },
@@ -787,7 +787,7 @@
     "venue": "ACM International Conference on Multimedia (ACM MM), Seattle, WA, USA",
     "note": "October 2020, pp. 789--797",
     "links": {
-      "pdf": "media/pdf/2008.03889.pdf",
+      "pdf": "https://arxiv.org/pdf/2008.03889",
       "code": "media/code/LinearityIQA-master.zip",
       "slide": "media/pdf/MM20-fp0612.mp4",
       "poster": "media/pdf/MM20-fp0612-one-slide.pdf"
@@ -811,7 +811,7 @@
     "venue": "pp. 657--667",
     "note": "",
     "links": {
-      "pdf": "media/pdf/paper204.pdf",
+      "pdf": "https://www.jdl.link/doc/2011/20201224_Liu2020_Chapter_UnsupervisedSurgicalInstrument.pdf",
       "code": "media/code/AGSD-Surgical-Instrument-Segmentation-master.zip",
       "slide": "media/pdf/MICCAI_2020_Slides.pdf",
       "poster": "media/pdf/Abstract_204.pdf"
@@ -886,7 +886,7 @@
     "venue": "IEEE Visual Communications and Image Processing (VCIP), Sydney, Australia",
     "note": "December 2019, pp. 1--4",
     "links": {
-      "pdf": "media/pdf/229.pdf",
+      "pdf": "https://www.jdl.link/doc/2011/20191227_229.pdf",
       "poster": "media/pdf/VCIP_poster_1.2.pdf"
     },
     "tags": [],
@@ -985,7 +985,7 @@
     "venue": "449--457",
     "note": "",
     "links": {
-      "pdf": "media/pdf/paper96.pdf",
+      "pdf": "https://www.jdl.link/doc/2011/20191227_paper96.pdf",
       "code": "media/code/miccai19-master.zip"
     },
     "tags": [],
@@ -1031,7 +1031,7 @@
     "venue": "pp. 476--484",
     "note": "",
     "links": {
-      "pdf": "media/pdf/paper37.pdf",
+      "pdf": "https://arxiv.org/pdf/2008.11954",
       "slide": "media/pdf/7_2_Daochang_2sag3xD.pptx",
       "poster": "media/pdf/MICCAI_2019_Poster_QpBvnvQ.pdf"
     },
@@ -1102,9 +1102,7 @@
     "title": "A 3D Visual Comfort Metric Based on Binocular Asymmetry Factor",
     "venue": "IEEE Fourth International Conference on Multimedia Big Data (BigMM), Xi'an, China",
     "note": "September 2018, pp. 1--4",
-    "links": {
-      "pdf": "media/pdf/BigMM_2018.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Feng Qi, Tingting Jiang, Jian Zhang, Huizhu Jia and Xilin Chen, A 3D Visual Comfort Metric Based on Binocular Asymmetry Factor, IEEE Fourth International Conference on Multimedia Big Data (BigMM), Xi'an, China, September 2018, pp. 1--4.",
     "source": {
@@ -1151,7 +1149,7 @@
     "venue": "IEEE International Conference on Multimedia and Expo Workshop (ICMEw), San Diego, CA, USA",
     "note": "July 2018, pp. 1--6",
     "links": {
-      "pdf": "media/pdf/TMIQA_fV.pdf",
+      "pdf": "https://arxiv.org/pdf/1810.08339",
       "code": "media/code/TMIQA-code_Ghb6STQ.zip"
     },
     "tags": [],
@@ -1173,7 +1171,7 @@
     "venue": "pp. 247--255",
     "note": "",
     "links": {
-      "pdf": "media/pdf/paper.pdf",
+      "pdf": "https://arxiv.org/pdf/1806.08089",
       "code": "media/code/RL-Surgical-Gesture-Segmentation-master.zip",
       "poster": "media/pdf/MICCAI_Poster_v7.pdf"
     },
@@ -1219,9 +1217,7 @@
     "title": "An Objective Assessment Method Based on Multi-level Factors for Panoramic Videos",
     "venue": "IEEE Visual Communications and Image Processing (VCIP), St. Petersburg, FL, USA",
     "note": "December 2017, pp. 1--4",
-    "links": {
-      "pdf": "media/pdf/VCIP_2017.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Shu Yang, Junzhe Zhao, Tingting Jiang, Jing Wang, Tariq Rahim, Bo Zhang, Zhaoji Xu, and Zesong Fei, An Objective Assessment Method Based on Multi-level Factors for Panoramic Videos, IEEE Visual Communications and Image Processing (VCIP), St. Petersburg, FL, USA, December 2017, pp. 1--4.",
     "source": {
@@ -1241,7 +1237,7 @@
     "venue": "International Conference on Sensing and Imaging (ICSI)",
     "note": "2017",
     "links": {
-      "pdf": "media/pdf/Blur-Specific_NR-IQA_A_Classification_and_Review_of_Representative_Methods.pdf"
+      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-319-91659-0_4.pdf"
     },
     "tags": [],
     "rawCitation": "Dingquan Li and Tingting Jiang. Blur-Specific No-Reference Image Quality Assessment: A Classification and Review of Representative Methods, International Conference on Sensing and Imaging (ICSI), 2017.",
@@ -1262,7 +1258,7 @@
     "venue": "ACM International Conference on Multimedia (ACM MM), Mountain View, CA, USA",
     "note": "October 2017, pp. 378--386",
     "links": {
-      "pdf": "media/pdf/acmmm2017.pdf",
+      "pdf": "https://arxiv.org/pdf/1810.08169",
       "code": "media/code/SFA-SFA-v1.0.zip",
       "slide": "media/pdf/frp303-fast_forward.pptx",
       "poster": "media/pdf/acmmm17_poster-updated_3BofFhr.pdf"
@@ -1285,9 +1281,7 @@
     "title": "From Image Quality to Patch Quality: An Image-Patch Model for No-Reference Image Quality Assessment",
     "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), New Orleans, LA, USA",
     "note": "March 2017, pp. 1238--1242",
-    "links": {
-      "pdf": "media/pdf/ICASSP_2017.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Wen Heng, Tingting Jiang, From Image Quality to Patch Quality: An Image-Patch Model for No-Reference Image Quality Assessment, IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), New Orleans, LA, USA, March 2017, pp. 1238--1242.",
     "source": {
@@ -1306,9 +1300,7 @@
     "title": "International",
     "venue": "IEEE Workshop on Multimedia Services and Technologies for E-health (MUST-EH), Hong Kong, China",
     "note": "July 2017, pp. 115--120",
-    "links": {
-      "pdf": "media/pdf/08026213.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Zhiwei Fan, Congliang Chen, and Tingting Jiang, A Semi-Automatic Editing Method for Surgery Videos, International IEEE Workshop on Multimedia Services and Technologies for E-health (MUST-EH), Hong Kong, China, July 2017, pp. 115--120.",
     "source": {
@@ -1327,9 +1319,7 @@
     "title": "Thematic Workshop of",
     "venue": "ACM International Conference on Multimedia (ACM MMw), Mountain View, CA, USA",
     "note": "October 2017, pp. 520--528",
-    "links": {
-      "pdf": "media/pdf/MM_2017_workshop.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Wen Heng, Tingting Jiang, Surveillance Video Quality Assessment Based on Face Recognition, Thematic Workshop of ACM International Conference on Multimedia (ACM MMw), Mountain View, CA, USA, October 2017, pp. 520--528.",
     "source": {
@@ -1372,7 +1362,7 @@
     "venue": "Asian Conference on Computer Vision (ACCV)",
     "note": "2016",
     "links": {
-      "pdf": "media/pdf/ACCV_2016.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=IU8-5aLRGiozA7nCz-sM7CYU8-an7-QDLRUZMNCYMzVRMzl0gihFp2hmCIa0oShkoSyDL1yYU4GPo7lYL77aU4r2U8VVL7n2ozUZo7Q2MNVFLRnfMlCDU8rFUz9iUm7Jv2nto4OYLR7sLz7YLzGYM47soz-aoRQFCIMm6TyYLR7DgjfNQmOeqInxgDTJQty0LzGYMkyPLzligtA8pUqcc&oid=1632373898&tid=1024&nid=1155&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Zhaoxiong Cui, Tingting Jiang, No-Reference Video Shakiness Quality Assessment, Asian Conference on Computer Vision (ACCV), 2016.",
@@ -1393,7 +1383,7 @@
     "venue": "International Conference on Image Processing (ICIP), Phoenix, AZ, USA",
     "note": "September 2016, pp. 2077-2081",
     "links": {
-      "pdf": "media/pdf/ICIP_2016.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=InNC54M4LPM7-DMCzlPnzVVU4LsLlLQDU4LaL4nkLR7bnRl0gihFp2hmCIa0LSyZUSyYLYyDMNCbolLaUzV2UmviU4TVMR9DUm78LzV2ozfFL8-aL77ZLmWFLlC8LNM2gjfNQmOeLmGPM47PLm7aLml8LR-sL4vi5DTmq5fFLmGPM1baQ2CeoDTNpShXptQ0g47aLmU0Lz7iMSbw62q8c&oid=1632373898&tid=1024&nid=1155&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Yeji Shen, Tingting Jiang, Ranking Consistent Rate: New Evaluation Criterion on Pairwise Subjective Experiments, International Conference on Image Processing (ICIP), Phoenix, AZ, USA, September 2016, pp. 2077-2081.",
@@ -1437,7 +1427,7 @@
     "venue": "IEEE International Conference on Systems, Man, and Cybernetics (SMC), Kowloon Tong, Hong Kong",
     "note": "October 2015, pp. 1561--1566",
     "links": {
-      "pdf": "media/pdf/SMC_2015.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rLzfIkMm6RozrRU54UZLm7YozLDM8nCVM7V2nzN8LNWkLmG0gihFp2hmCIa0MYyinSysnky8LR-PMRLPMzLsnzlDMzA2LmMkLm7PL4LbolnFLz7aolVknmAFLz-iLN-ZgjfNQmOeLmGPMm7PL47ZMzNPozU8M47454-aLzrFvDim5sXwCIbj5sMaC5W4QSf46dWiCsnivtVO-dMXpITOC5WX6dN9QthY-2h1qtrm62TDQSfXpIVjQSfP6IVOq5nb-2V4vDr4vDiTpjUJv2nto4xXQ280qIbtpYyPLR-8g47aoRLJqdQnx&oid=1632373898&tid=1024&nid=1083&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Xiang Zhang, Shiqi Wang, Ke Gu, Tingting Jiang, Siwei Ma and Wen Gao, Sparse Structural Similarity for Objective Image Quality Assessment, IEEE International Conference on Systems, Man, and Cybernetics (SMC), Kowloon Tong, Hong Kong, October 2015, pp. 1561--1566.",
@@ -1481,9 +1471,7 @@
     "title": "First-Person Multiple Object Tracking in Complex Traffic Scenes",
     "venue": "International Conference on Image Processing (ICIP), Paris, France",
     "note": "October 2014, pp. 2343--2347",
-    "links": {
-      "pdf": "media/pdf/ICIP_2014.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Tingting Jiang, Zhao Zhang, Yuansheng Xu, Yichong Bai, and Yizhou Wang, First-Person Multiple Object Tracking in Complex Traffic Scenes, International Conference on Image Processing (ICIP), Paris, France, October 2014, pp. 2343--2347.",
     "source": {
@@ -1503,7 +1491,7 @@
     "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Columbus, OH, USA",
     "note": "June 2014, pp. 3003--3010",
     "links": {
-      "pdf": "media/pdf/CVPR_2014.pdf"
+      "pdf": "https://openaccess.thecvf.com/content_cvpr_2014/papers/Chen_Quality_Assessment_for_2014_CVPR_paper.pdf"
     },
     "tags": [],
     "rawCitation": "Zhengying Chen, Tingting Jiang, and Yonghong Tian, Quality Assessment for Comparing Image Enhancement Algorithms, IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Columbus, OH, USA, June 2014, pp. 3003--3010.",
@@ -1523,9 +1511,7 @@
     "title": "September 2014",
     "venue": "pp. 226--231",
     "note": "",
-    "links": {
-      "pdf": "media/pdf/QoMEX_2014.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Zhiwei Fan, Tingting Jiang, Subjective Quality Assessment of Mobile 3D Videos, International Workshop on Quality of Multimedia Experience (QoMEX), Singapore, September 2014, pp. 226--231.",
     "source": {
@@ -1568,7 +1554,7 @@
     "venue": "7, pp. 1832–1840",
     "note": "July 2013",
     "links": {
-      "pdf": "media/pdf/PR_2012.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rLmrI7L4WfnN78U5lr2MzT7L4Q7MzLC4nRLDL4l8n7V7Umv0gihFp2hmCIa0LYysU1ysokybM4lsolC4L8WVMRNPnz6VMm6kMRVVMzlPnRnFnl-soRNZnlnFLznRo7CagjfNQmOeLmGPL47YL47PMzlsMz78LzCPMThpLi8xvd-x6DVJQYfOqIVJQYbaQ2CeoDTNpShXptQ0g47aLmU0LzGZLSbw62Q8c&oid=1632373898&tid=1024&nid=1081&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Liang Wang, Yizhou Wang, Tingting Jiang, Debin Zhao, and Wen Gao, Learning Discriminative Features for Fast Frame-Based Action Recognition, Pattern Recognition, Vol. 46, No. 7, pp. 1832–1840, July 2013.",
@@ -1589,7 +1575,7 @@
     "venue": "International Conference on Computer Vision (ICCV), Sydney, Australia",
     "note": "December 2013",
     "links": {
-      "pdf": "media/pdf/ICCV_2013.pdf"
+      "pdf": "https://www.openaccess.thecvf.com/content_iccv_2013/papers/Ma_A_Method_of_2013_ICCV_paper.pdf"
     },
     "tags": [],
     "rawCitation": "Chang Ma, Zhongqian Dong, Tingting Jiang, Yizhou Wang and Wen Gao, A Method of Perceptual-Based Shape Decomposition, International Conference on Computer Vision (ICCV), Sydney, Australia, December 2013.",
@@ -1610,7 +1596,7 @@
     "venue": "International Conference on Image Processing (ICIP), Melbourne, Australia",
     "note": "September 2013, pp. 34--38",
     "links": {
-      "pdf": "media/pdf/ICIP_2013.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rnzGIsL8-ZLRAkU5NrRL4lbLNL4UNWC2L4WVMzA2UmlsLz70gihFp2hmCIa0U1y4MYhVUYybnlLiozW7nRQfLRGsM49YLRCaLNQVMzn2L4TFM8-snm-YU4VFLmM2L7CigjfNQmOeLmGPL47YLmLbMzU4Lm94MmGi53thNoI4OkbaQ2CeoDTNpShXptQ0g47aLmU0LzGZLSbw62Q8c&oid=1632373898&tid=1024&nid=1081&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Feng Qi, Tingting Jiang, Xiaopeng Fan, Siwei Ma, and Debin Zhao, Stereoscopic Video Quality Assessment Based on Stereo Just-Noticeable Difference Model, International Conference on Image Processing (ICIP), Melbourne, Australia, September 2013, pp. 34--38.",
@@ -1655,7 +1641,7 @@
     "venue": "19, No. 8, pp. 463-466",
     "note": "August 2012",
     "links": {
-      "pdf": "media/pdf/SPL_2012.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=roRvIZolV2M4NPL5z9PLlUbLzU8oz7CinlCZn7CZoRLDM7C0gihFp2hmCIa0LYysUYy8MYyZL4AkolQVo7-inz7DnzvYn7liMm9YMNrfMNMFLzLinNVfozQFn7W7L7CJv2nto4OYLR74Lz7PLzLPMm-4MRvDLmTFQsr05sMapVhYQIM06trYqIbj-2iXvsMXptv9CDhJ62hivjL9QthY-2hmCDPiQ2rN-2h1qtrm6kfNQ5nTCsnXpDZJv2nto4xXQ280qIbtpYyPLR-8g47aoRGJqdQnx&oid=1632373898&tid=1024&nid=1080&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Ge Guo, Tingting Jiang, Yizhou Wang and Wen Gao, Recovering Missing Data for Occluded Object Detection. IEEE Signal Processing Letters, Vol. 19, No. 8, pp. 463-466, August 2012.",
@@ -1675,9 +1661,7 @@
     "title": "Novel Spatio-Temporal Structural Information Based Video Quality Metric",
     "venue": "IEEE Transactions on Circuits and Systems for Video Technology, Vol. 22, No. 7, pp. 989-998",
     "note": "July 2012",
-    "links": {
-      "pdf": "media/pdf/TCSVT_2012.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Yue Wang,Tingting Jiang, Siwei Ma, and Wen Gao, Novel Spatio-Temporal Structural Information Based Video Quality Metric, IEEE Transactions on Circuits and Systems for Video Technology, Vol. 22, No. 7, pp. 989-998, July 2012.",
     "source": {
@@ -1697,7 +1681,7 @@
     "venue": "pp. 1--6",
     "note": "",
     "links": {
-      "pdf": "media/pdf/VCIP_2012_0193.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rM7rIVMN7iUlLsL5mlaMm-ZUz-ZL4NCYL7-PMmnkLNLinzL0gihFp2hmCIa0MYhRUYy4USh7oz-snmrfLNM7MNCYL4QRU4Q7UNlYozN4MmfFL8VkU8VVU4TFLz9aU4UagjfNQmOeLmGPL47PLR7ZLmCYMm7PL4va5sQmq5fFLmGPLTyaLzN4gjfNQmOeqInxgDTJQty0LzGYMkyPLR9agtA8pUQcc&oid=1632373898&tid=1024&nid=1080&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Yue Wang, Tingting Jiang, Siwei Ma, and Wen Gao, Spatio-Temporal SSIM Index for Video Quality Assessment, Visual Communications and Image Processing（VCIP), San Diego, CA, USA, November 2012, pp. 1--6.",
@@ -1718,7 +1702,7 @@
     "venue": "IEEE International Symposium on Circuits and Systems (ISCAS), Seoul, Korea (South)",
     "note": "May 2012, pp. 1712--1715",
     "links": {
-      "pdf": "media/pdf/ISCAS_2012.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rLR9I8Um7aUmL8L5lL8nmNDL47ioR6C7nzGPUmU4M4nVnzv0gihFp2hmCIa0USyaLkyaLYyDL7Wkn7UDoRLanR98LzL4nmC8ozTfozLYnzTFL8LDolnfU4TFnRUaM7CJv2nto4OYLR7YMm-bLzvYLz98Lz-4LTBX0QRTOeR19WnP6IVOq5nb-2ht-2rZv2rYqIrJCDl9C5M4Q5M4pIrJ6kftps-9vsnTvtr0vDM0v2Tm-2TxCI6TvYbaQ2CeoDTNpShXptQ0g47aLmU0LzGZLkbw62Q8c&oid=1632373898&tid=1024&nid=1080&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Feng Qi, Tingting Jiang, Siwei Ma, and Debin Zhao, Quality of Experience Assessment for Stereoscopic Images, IEEE International Symposium on Circuits and Systems (ISCAS), Seoul, Korea (South), May 2012, pp. 1712--1715.",
@@ -1739,7 +1723,7 @@
     "venue": "IEEE Visual Communications and Image Processing (VCIP), San Diego, CA, USA",
     "note": "November 2012, pp. 1--6",
     "links": {
-      "pdf": "media/pdf/VCIP_2012_0119.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rnRGIPUNUaL8-8n5m9PolnkU4nknmvCaL4G8MRU8MzNsLRG0gihFp2hmCIa0oSyYLSyaoShkLzC8LNr2nl-YL8W2oRN4LzAVnRf2M46VLRfFol-bUmN4olMFUmUDLmGJv2nto4OYLR74Lz7aLz94LzU4MzL8LRWF6tMXvVyYLR7Y54GPLzTwqtwJv2nto4xXQ280qIbtpYyPLR-8g47aoRGJqdQnx&oid=1632373898&tid=1024&nid=1080&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Jingjing Han,Tingting Jiang, and Siwei Ma, Stereoscopic Video Quality Assessment Model Based on Spatial-Temporal Structural Information, IEEE Visual Communications and Image Processing (VCIP), San Diego, CA, USA, November 2012, pp. 1--6.",
@@ -1760,7 +1744,7 @@
     "venue": "Asian Conference on Computer Vision (ACCV), Daejeon, Korea",
     "note": "November 2012, pp. 188--201",
     "links": {
-      "pdf": "media/pdf/ACCV_2012.pdf"
+      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-642-37444-9_15.pdf"
     },
     "tags": [],
     "rawCitation": "Tingting Jiang, Zhongqian Dong, Chang Ma, and Yizhou Wang, Toward Perception-Based Shape Decomposition, Asian Conference on Computer Vision (ACCV), Daejeon, Korea, November 2012, pp. 188--201.",
@@ -1781,7 +1765,7 @@
     "venue": "International Conference on Computer Vision Workshop (ICCVw), Barcelona, Spain",
     "note": "November 2011, pp. 1364--1371",
     "links": {
-      "pdf": "media/pdf/ICCV_2011.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rLmVIRLmG8L4lso5RQ7Ul7sMR7aLm-CsLzffoR94M7rRUmG0gihFp2hmCIa0okyDL1y4nShknz7DMmvPLl7sUmQkM8WkLz9DnNQ2oRlbnmMFozU8nmLDM7rFMR9bo7nRgjfNQmOeLmGPLz7YLmLPoR7ZLmvYoz9soVhXCDMDLzVspsWKvDA0vVhaC5W8qIiapsW8CIbmQSbaQ2CeoDTNpShXptQ0g47aLmU0LzGsokbw62Q8c&oid=1632373898&tid=1024&nid=1078&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Ge Guo, Yizhou Wang, Tingting Jiang, Alan Yuille, and Wen Gao, Computing Importance of 2D Contour Parts by Reconstructability, International Conference on Computer Vision Workshop (ICCVw), Barcelona, Spain, November 2011, pp. 1364--1371.",
@@ -1802,7 +1786,7 @@
     "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Colorado Springs, CO, USA",
     "note": "June 2011, pp. 3257--3264",
     "links": {
-      "pdf": "media/pdf/CVPR_2011_0295_1dKycjz.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rMRfIVU4n7MllPn5mLPMRGZnz-PnzUCPoz7DLzUbMmCiUzU0gihFp2hmCIa0USyDnkhVMkhVnRM2U8rRMzAVolrkUzGanmNaMR-ZLzQ7L4rFnRvZMlCiMznFMRUPU4Q7gjfNQmOeLmGPLzvPLzUYLz7bL4vPM4TFCsQavTyYLR7P54GYozlJv2nto4xXQ280qIbtpYyPLR-8g47aM49JqdQnx&oid=1632373898&tid=1024&nid=1078&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Liang Wang, Yizhou Wang, Tingting Jiang, and Wen Gao, Instantly Telling What Happens in a Video Sequence Using Simple Features, IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Colorado Springs, CO, USA, June 2011, pp. 3257--3264.",
@@ -1822,9 +1806,7 @@
     "title": "November 2011",
     "venue": "pp. 1--4",
     "note": "",
-    "links": {
-      "pdf": "media/pdf/VCIP_2011.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Xiaoming Li, Yue Wang, Debin Zhao, Tingting Jiang, and Nan Zhang, Joint Just Noticeable Difference Model Based on Depth Perception for Stereoscopic Images, Visual Communications and Image Processing (VCIP), Tainan, Taiwan, November 2011, pp. 1--4.",
     "source": {
@@ -1844,7 +1826,7 @@
     "venue": "ACM International Conference on Multimedia (ACM MM), Scottsdale, AZ, USA",
     "note": "November 2011, pp. 393--402",
     "links": {
-      "pdf": "media/pdf/MM_2011.pdf"
+      "pdf": "https://math.pku.edu.cn/teachers/yaoy/publications/ACM_MM_2011_preprint_mfp12x.pdf"
     },
     "tags": [],
     "rawCitation": "Qianqian Xu, Tingting Jiang, Yuan Yao, Qingming Huang, Bowei Yan, and Weisi Lin, Random Partial Paired Comparison for Subjective Video Quality Assessment via HodgeRank, ACM International Conference on Multimedia (ACM MM), Scottsdale, AZ, USA, November 2011, pp. 393--402.",
@@ -1865,7 +1847,7 @@
     "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Colorado Springs, CO, USA",
     "note": "June 2011, pp. 441--448",
     "links": {
-      "pdf": "media/pdf/CVPR_2011_0470_Q9svrhf.pdf"
+      "pdf": "https://math.pku.edu.cn/teachers/yaoy/publications/cvpr2011.pdf"
     },
     "tags": [],
     "rawCitation": "Wei Wang, Cheng Chen, Yizhou Wang, Tingting Jiang, Fang Fang, and Yuan Yao, Simulating Human Saccadic Scanpaths on Natural Images, IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Colorado Springs, CO, USA, June 2011, pp. 441--448.",
@@ -1886,7 +1868,7 @@
     "venue": "IEEE International Symposium on Circuits and Systems (ISCAS), Rio de Janeiro, Brazil",
     "note": "May 2011, pp. 365--368",
     "links": {
-      "pdf": "media/pdf/ISCAS_2011.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rLzVI7MzCPLmGbU5mUiLzLiMmGaMNMCRoRW7ozfkL4LaMzl0gihFp2hmCIa0LYyPoShRMShfLNLan7VVnl7bo7QfM87aLzGbMmWRUz-DozMFnllPnm-YM4WFLzG8M7CbgjfNQmOeLmGPLzvPLzUYMm78MzNYLmQFq5MmC5MFLmGPLSbaQ2CeoDTNpShXptQ0g47aLmU0LzGsokbw62Q8c&oid=1632373898&tid=1024&nid=1078&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Zhebin Zhang, Yizhou Wang, Tingting Jiang, and Wen Gao, Stereoscopic Learning for Disparity Estimation, IEEE International Symposium on Circuits and Systems (ISCAS), Rio de Janeiro, Brazil, May 2011, pp. 365--368.",
@@ -1907,7 +1889,7 @@
     "venue": "International Conference on Image Processing (ICIP), Brussels, Belgium",
     "note": "September 2011, pp. 909--912",
     "links": {
-      "pdf": "media/pdf/ICIP_2011.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rUNlIYLNl4Um-ZM5zQkU4rVU4NaLzfCVU8r7LzrRnzQfUl70gihFp2hmCIa0M1hRLYhVMYyZLNLiLNVfM4GDUz67Lzffo7rRnz-iMmNaL4WFoz-PnzQ7U8QFU4vbUzLJv2nto4OYLR7PLz-YL47ZLzl8MmUaozUD5DTmq5fFLtn8p4MNp5rO62Tm6IrF_tAApt6Eq2r1qIZJv2nto4xXQ280qIbtpYyPLR-8g47aM49JqdQnx&oid=1632373898&tid=1024&nid=1078&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Zhebin Zhang, Yizhou Wang, Tingting Jiang, and Wen Gao, Visual Pertinent 2D-to-3D Video Conversion by Multi-Cue Fusion, International Conference on Image Processing (ICIP), Brussels, Belgium, September 2011, pp. 909--912.",
@@ -1927,9 +1909,7 @@
     "title": "December 2010",
     "venue": "pp. 274--277",
     "note": "",
-    "links": {
-      "pdf": "media/pdf/PCS_2010.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "Yue Wang, Tingting Jiang, Siwei Ma and Wen Gao, Image Quality Assessment Based on Local Orientation Distribution, Picture Coding Symposium (PCS), Nagoya, Japan, December 2010, pp. 274--277.",
     "source": {
@@ -1949,7 +1929,7 @@
     "venue": "International Conference on Pattern Recognition (ICPR), Istanbul, Turkey",
     "note": "August 2010, pp. 3878--3881",
     "links": {
-      "pdf": "media/pdf/ICPR_2010.pdf"
+      "pdf": "https://idm.pku.edu.cn/virtual_attach_file.vsb?afc=rMm6IRozQkn7liM587ZM8l4MzG4n77CPoRUDLNQVnlnRLll0gihFp2hmCIa0MShRUYhRUSyiLmlPLRNbLNWRUm94MlrRozl8o7UaLRnVM4nFoll8MRLZolWFLlW7nzGZgjfNQmOentTJQ2TJQYfM6IP8q5fOQSfuCtXTCsU9SIb462VJCDr4-d6X6299zDMmpdr4qIhJgjfNQmOeqInxgDTJQty0LzGYMkyPLRvsgtA8pUQcc&oid=1632373898&tid=1024&nid=1077&e=.pdf"
     },
     "tags": [],
     "rawCitation": "Ge Guo, Tingting Jiang, Yizhou Wang and Wen Gao, Finding Multiple Object Instances With Occlusion, International Conference on Pattern Recognition (ICPR), Istanbul, Turkey, August 2010, pp. 3878--3881.",
@@ -1970,7 +1950,7 @@
     "venue": "IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Miami, Florida, USA",
     "note": "June 2009, pp. 848--855",
     "links": {
-      "pdf": "media/pdf/CVPR_2009.pdf"
+      "pdf": "https://jurie.users.greyc.fr/papers/09_cvpr.pdf"
     },
     "tags": [],
     "rawCitation": "Tingting Jiang, Frederic Jurie and Cordelia Schmid, Learning Shape Prior Models for Object Matching, IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Miami, Florida, USA, June 2009, pp. 848--855.",
@@ -1991,7 +1971,7 @@
     "venue": "International Conference on Pattern Recognition (ICPR), Tampa, Florida, USA",
     "note": "December 2008, pp. 1--4",
     "links": {
-      "pdf": "media/pdf/ICPR_2008.pdf"
+      "pdf": "https://users.cs.duke.edu/~tomasi/papers/jiang/jiangICPR08.pdf"
     },
     "tags": [],
     "rawCitation": "Tingting Jiang and Carlo Tomasi, Robust Shape Normalization Based on Implicit Representations, International Conference on Pattern Recognition (ICPR), Tampa, Florida, USA, December 2008, pp. 1--4.",
@@ -2012,7 +1992,7 @@
     "venue": "International Conference on Computer Vision Workshop (ICCVw) on Non-rigid Registration and Tracking through Learning, Rio de Janeiro, Brazil",
     "note": "October 2007, pp. 1--7",
     "links": {
-      "pdf": "media/pdf/ICCV_2007.pdf"
+      "pdf": "https://users.cs.duke.edu/~tomasi/papers/jiang/jiangICCVNRTL07.pdf"
     },
     "tags": [],
     "rawCitation": "Tingting Jiang and Carlo Tomasi, Finite-Element Level-Set Curve Particles, International Conference on Computer Vision Workshop (ICCVw) on Non-rigid Registration and Tracking through Learning, Rio de Janeiro, Brazil, October 2007, pp. 1--7.",
@@ -2033,7 +2013,7 @@
     "venue": "International Conference on Distributed Smart Cameras (ICDSC), Vienna, Austria",
     "note": "September 2007, pp. 305--312",
     "links": {
-      "pdf": "media/pdf/ICDSC_2007.pdf"
+      "pdf": "https://www2.stat.duke.edu/~scs/Papers/ICDSC_BoundaryTrack_07.pdf"
     },
     "tags": [],
     "rawCitation": "Tingting Jiang, Carlo Tomasi and Scott C. Schmidler, How to Dispatch Observers to Track an Evolving Boundary, International Conference on Distributed Smart Cameras (ICDSC), Vienna, Austria, September 2007, pp. 305--312.",
@@ -2054,7 +2034,7 @@
     "venue": "European Conference on Computer Vision (ECCV), Graz, Austria",
     "note": "May 2006, pp. 633--644",
     "links": {
-      "pdf": "media/pdf/ECCV_2006.pdf"
+      "pdf": "https://link.springer.com/content/pdf/10.1007/11744078_49.pdf"
     },
     "tags": [],
     "rawCitation": "Tingting Jiang and Carlo Tomasi, Level-Set Curve Particles, European Conference on Computer Vision (ECCV), Graz, Austria, May 2006, pp. 633--644.",
@@ -2075,7 +2055,7 @@
     "venue": "IEEE Transactions on Robotics, Vol. 21, No. 6, pp. 1105-1115",
     "note": "December 2005",
     "links": {
-      "pdf": "media/pdf/TR_2005.pdf"
+      "pdf": "https://users.cs.duke.edu/~reif/paper/sunz/bridge/bridge.pub.pdf"
     },
     "tags": [],
     "rawCitation": "Zheng Sun, David Hsu, Tingting Jiang, Hanna Kurniawati and John Reif, Narrow Passage Sampling for Probabilistic Roadmap Planning, IEEE Transactions on Robotics, Vol. 21, No. 6, pp. 1105-1115, December 2005.",
@@ -2095,9 +2075,7 @@
     "title": "The Bridge Test for Sampling Narrow Passages with Probabilistic Roadmap Planners",
     "venue": "IEEE International Conference on Robotics and Automation (ICRA), Taipei, Taiwan",
     "note": "September 2003, pp. 4420--4426",
-    "links": {
-      "pdf": "media/pdf/ICRA_2003.pdf"
-    },
+    "links": {},
     "tags": [],
     "rawCitation": "David Hsu, Tingting Jiang, John H. Reif, and Zheng Sun, The Bridge Test for Sampling Narrow Passages with Probabilistic Roadmap Planners, IEEE International Conference on Robotics and Automation (ICRA), Taipei, Taiwan, September 2003, pp. 4420--4426.",
     "source": {
