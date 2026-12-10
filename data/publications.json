@@ -1,5 +1,139 @@
 [
   {
+    "id": "wang-2026-mycosis-fungoides",
+    "type": "journal",
+    "year": 2026,
+    "authors": "Huizhong Wang, Zihao Liu, Haihao Pan, Kecen Liu, Yujie Wen, Yao Qin, Jingyang Dang, Mingjia Li, Ziyang Cui, Tingting Jiang, Yang Wang",
+    "title": "A 3-Dimensional-Optimized Artificial Imaging Model for the Skin Tumor Burden Assessment of Mycosis Fungoides",
+    "venue": "Journal of Investigative Dermatology",
+    "note": "Vol. 146, Issue 1, pp. 55-63.e7, 2026",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "yang-2026-beyond-score-changes",
+    "type": "journal",
+    "year": 2026,
+    "authors": "Chenxi Yang, Yujia Liu, Dingquan Li, Yan Zhong, Tingting Jiang",
+    "title": "Beyond Score Changes: Adversarial Attack on No-Reference Image Quality Assessment from Two Perspectives",
+    "venue": "IEEE Transactions on Multimedia",
+    "note": "Vol. 28, pp. 8810-8824, 2026",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "wang-2026-bone-morphology",
+    "type": "journal",
+    "year": 2026,
+    "authors": "Dingyu Wang, Chao Liu, Xinwei Du, Xueqing Yu, Jiaxin Liu, Shanggui Liu, Songlin Zhang, Tingting Jiang, Dong Jiang",
+    "title": "Bone Morphology as a Significant Risk Factor for Anterior Cruciate Ligament Injury",
+    "venue": "npj Digital Medicine",
+    "note": "Vol. 9, No. 745, 2026",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "liu-2026-dermclinical",
+    "type": "journal",
+    "year": 2026,
+    "authors": "Zihao Liu, Zhiqiang Hu, Ruiqin Xiong, Shaoting Zhang, Tingting Jiang",
+    "title": "DermClinical: Clinical-oriented dataset and evaluation for computer-aided dermatological diagnosis",
+    "venue": "Neurocomputing",
+    "note": "Vol. 659, No. 131811, 2026",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "zhong-2026-generalizable-biqa",
+    "type": "conference",
+    "year": 2026,
+    "authors": "Yan Zhong, Zhiyuan You, Xinping Zhao, Li Zhang, Xinyuan Song, Ruoyu Zhao, Lei Shi, Tingting Jiang",
+    "title": "Generalizable Blind Image Quality Assessment with Retrieval Augmentation and Contrastive Vision-Text Local Meta-Training",
+    "venue": "ACM MM 2026",
+    "note": "34th ACM International Conference on Multimedia",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "wang-2026-knee-osteoarthritis",
+    "type": "journal",
+    "year": 2026,
+    "authors": "Dingyu Wang, Xueqing Yu, Xinwei Du, Jiaxin Liu, Jiajun Liu, Shan Zeng, Tingting Jiang, Dong Jiang",
+    "title": "Predicting Knee Osteoarthritis Radiographic Progression: A Multimodal Diffusion Approach",
+    "venue": "Osteoarthritis and Cartilage",
+    "note": "Online ahead of print, August 2026. DOI: 10.1016/j.joca.2026.08.013",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.joca.2026.08.013"
+    },
+    "tags": []
+  },
+  {
+    "id": "zhong-2025-adaptive-prompt-biqa",
+    "type": "conference",
+    "year": 2025,
+    "authors": "Yan Zhong, Xinping Zhao, Li Zhang, Xinyuan Song, Tingting Jiang",
+    "title": "Adaptive Prompt Learning for Blind Image Quality Assessment with Multi-modal Mixed-datasets Training",
+    "venue": "ACM MM 2025",
+    "note": "Dublin, Ireland, 2025, pp. 7453-7462",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "liu-2025-diffact-plus-plus",
+    "type": "journal",
+    "year": 2025,
+    "authors": "Daochang Liu, Qiyue Li, AnhDung Dinh, Tingting Jiang, Mubarak Shah, Chang Xu",
+    "title": "DiffAct++: Diffusion Action Segmentation",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "note": "Vol. 47, No. 3, pp. 1644-1659, March 2025",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "zhong-2025-semi-supervised-biqa",
+    "type": "conference",
+    "year": 2025,
+    "authors": "Yan Zhong, Chenxi Yang, Suyuan Zhao, Tingting Jiang",
+    "title": "Semi-Supervised Blind Quality Assessment with Confidence-quantifiable Pseudo-label Learning for Authentic Images",
+    "venue": "ICML 2025",
+    "note": "Vancouver, Canada, PMLR 267, 2025",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "liu-2025-efficient-foundation-model",
+    "type": "conference",
+    "year": 2025,
+    "authors": "Zhaochen Liu, Limeng Qiao, Xiangxiang Chu, Lin Ma, Tingting Jiang",
+    "title": "Towards Efficient Foundation Model for Zero-shot Amodal Segmentation",
+    "venue": "CVPR 2025",
+    "note": "Nashville, TN, USA, June 2025, pp. 20254-20264",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "liu-2024-aclnet",
+    "type": "conference",
+    "year": 2024,
+    "authors": "Chao Liu, Xueqing Yu, Dingyu Wang, Tingting Jiang",
+    "title": "ACLNet: A Deep Learning Model for ACL Rupture Classification Combined with Bone Morphology",
+    "venue": "MICCAI 2024",
+    "note": "Marrakech, Morocco, October 2024, pp. 57-67",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "shi-2024-amodal-laparoscopic",
+    "type": "conference",
+    "year": 2024,
+    "authors": "Ruohua Shi*, Zhaochen Liu*, Lingyu Duan, Tingting Jiang",
+    "title": "Amodal Segmentation for Laparoscopic Surgery Video Instruments",
+    "venue": "ICSI 2024",
+    "note": "Huangshan City, China, August 2024",
+    "links": {},
+    "tags": []
+  },
+  {
     "id": "liu-2024-blade",
     "type": "conference",
     "year": 2024,
@@ -24,6 +158,28 @@
       "legacySection": "Conference Publications",
       "legacyOrder": 2
     }
+  },
+  {
+    "id": "zhong-2024-causal-iqa",
+    "type": "conference",
+    "year": 2024,
+    "authors": "Yan Zhong, Xingyu Wu, Li Zhang, Chenxi Yang, Tingting Jiang",
+    "title": "Causal-IQA: Towards the Generalization of Image Quality Assessment Based on Causal Inference",
+    "venue": "ICML 2024",
+    "note": "Vienna, Austria, July 2024, pp. 61747-61762",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "liu-2024-defense-adversarial-attacks",
+    "type": "conference",
+    "year": 2024,
+    "authors": "Yujia Liu*, Chenxi Yang*, Dingquan Li, Jianhao Ding, Tingting Jiang",
+    "title": "Defense Against Adversarial Attacks on No-Reference Image Quality Models with Gradient Norm Regularization",
+    "venue": "CVPR 2024",
+    "note": "Seattle, WA, USA, June 2024",
+    "links": {},
+    "tags": []
   },
   {
     "id": "shi-2024-evidential",
@@ -52,6 +208,28 @@
     }
   },
   {
+    "id": "yang-2024-query-based-black-box",
+    "type": "journal",
+    "year": 2024,
+    "authors": "Chenxi Yang, Yujia Liu, Dingquan Li, Tingting Jiang",
+    "title": "Exploring Vulnerabilities of No-Reference Image Quality Assessment Models: A Query-Based Black-Box Method",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+    "note": "Vol. 34, No. 12, pp. 12715-12729, December 2024",
+    "links": {},
+    "tags": []
+  },
+  {
+    "id": "shi-2024-shapemamba-em",
+    "type": "conference",
+    "year": 2024,
+    "authors": "Ruohua Shi, Qiufan Pang, Lei Ma, Lingyu Duan, Tingting Jiang, Tiejun Huang",
+    "title": "ShapeMamba-EM: Fine-Tuning Foundation Model with Local Shape Descriptors and Mamba Blocks for 3D EM Image Segmentation",
+    "venue": "MICCAI 2024",
+    "note": "Marrakech, Morocco, October 2024, pp. 731-741",
+    "links": {},
+    "tags": []
+  },
+  {
     "id": "liu-2024-robustness",
     "type": "conference",
     "year": 2024,
@@ -64,6 +242,17 @@
       "robustness",
       "large-scale models"
     ]
+  },
+  {
+    "id": "ye-2024-vipnet",
+    "type": "conference",
+    "year": 2024,
+    "authors": "Weining Ye, Zhixuan Li, Tingting Jiang",
+    "title": "VIPNet: Combining Viewpoint Information and Shape Priors for Instant Multi-view 3D Reconstruction",
+    "venue": "ACCV 2024",
+    "note": "Hanoi, Vietnam, December 2024, pp. 3379-3395",
+    "links": {},
+    "tags": []
   },
   {
     "id": "liu-2023-ci-net",
@@ -112,6 +301,17 @@
       "legacySection": "Conference Publications",
       "legacyOrder": 5
     }
+  },
+  {
+    "id": "li-2023-gin",
+    "type": "journal",
+    "year": 2023,
+    "authors": "Zhixuan Li, Weining Ye, Tingting Jiang, Tiejun Huang",
+    "title": "GIN: Generative INvariant Shape Prior for Amodal Instance Segmentation",
+    "venue": "IEEE Transactions on Multimedia",
+    "note": "Vol. 26, pp. 3924-3936, September 2023",
+    "links": {},
+    "tags": []
   },
   {
     "id": "li-2023-muva",

@@ -116,6 +116,96 @@
       <category>seminar</category>
     </item>
     <item>
+      <title>Publication: A 3-Dimensional-Optimized Artificial Imaging Model for the Skin Tumor Burden Assessment of Mycosis Fungoides</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:wang-2026-mycosis-fungoides</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+      <description>Huizhong Wang, Zihao Liu, Haihao Pan, Kecen Liu, Yujie Wen, Yao Qin, Jingyang Dang, Mingjia Li, Ziyang Cui, Tingting Jiang, Yang Wang. Journal of Investigative Dermatology. Vol. 146, Issue 1, pp. 55-63.e7, 2026</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: Beyond Score Changes: Adversarial Attack on No-Reference Image Quality Assessment from Two Perspectives</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:yang-2026-beyond-score-changes</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+      <description>Chenxi Yang, Yujia Liu, Dingquan Li, Yan Zhong, Tingting Jiang. IEEE Transactions on Multimedia. Vol. 28, pp. 8810-8824, 2026</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: Bone Morphology as a Significant Risk Factor for Anterior Cruciate Ligament Injury</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:wang-2026-bone-morphology</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+      <description>Dingyu Wang, Chao Liu, Xinwei Du, Xueqing Yu, Jiaxin Liu, Shanggui Liu, Songlin Zhang, Tingting Jiang, Dong Jiang. npj Digital Medicine. Vol. 9, No. 745, 2026</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: DermClinical: Clinical-oriented dataset and evaluation for computer-aided dermatological diagnosis</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:liu-2026-dermclinical</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+      <description>Zihao Liu, Zhiqiang Hu, Ruiqin Xiong, Shaoting Zhang, Tingting Jiang. Neurocomputing. Vol. 659, No. 131811, 2026</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: Generalizable Blind Image Quality Assessment with Retrieval Augmentation and Contrastive Vision-Text Local Meta-Training</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:zhong-2026-generalizable-biqa</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+      <description>Yan Zhong, Zhiyuan You, Xinping Zhao, Li Zhang, Xinyuan Song, Ruoyu Zhao, Lei Shi, Tingting Jiang. ACM MM 2026. 34th ACM International Conference on Multimedia</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
+      <title>Publication: Predicting Knee Osteoarthritis Radiographic Progression: A Multimodal Diffusion Approach</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:wang-2026-knee-osteoarthritis</guid>
+      <pubDate>Thu, 01 Jan 2026 12:00:00 GMT</pubDate>
+      <description>Dingyu Wang, Xueqing Yu, Xinwei Du, Jiaxin Liu, Jiajun Liu, Shan Zeng, Tingting Jiang, Dong Jiang. Osteoarthritis and Cartilage. Online ahead of print, August 2026. DOI: 10.1016/j.joca.2026.08.013</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: Adaptive Prompt Learning for Blind Image Quality Assessment with Multi-modal Mixed-datasets Training</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:zhong-2025-adaptive-prompt-biqa</guid>
+      <pubDate>Wed, 01 Jan 2025 12:00:00 GMT</pubDate>
+      <description>Yan Zhong, Xinping Zhao, Li Zhang, Xinyuan Song, Tingting Jiang. ACM MM 2025. Dublin, Ireland, 2025, pp. 7453-7462</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
+      <title>Publication: DiffAct++: Diffusion Action Segmentation</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:liu-2025-diffact-plus-plus</guid>
+      <pubDate>Wed, 01 Jan 2025 12:00:00 GMT</pubDate>
+      <description>Daochang Liu, Qiyue Li, AnhDung Dinh, Tingting Jiang, Mubarak Shah, Chang Xu. IEEE Transactions on Pattern Analysis and Machine Intelligence. Vol. 47, No. 3, pp. 1644-1659, March 2025</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: Semi-Supervised Blind Quality Assessment with Confidence-quantifiable Pseudo-label Learning for Authentic Images</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:zhong-2025-semi-supervised-biqa</guid>
+      <pubDate>Wed, 01 Jan 2025 12:00:00 GMT</pubDate>
+      <description>Yan Zhong, Chenxi Yang, Suyuan Zhao, Tingting Jiang. ICML 2025. Vancouver, Canada, PMLR 267, 2025</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
+      <title>Publication: Towards Efficient Foundation Model for Zero-shot Amodal Segmentation</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:liu-2025-efficient-foundation-model</guid>
+      <pubDate>Wed, 01 Jan 2025 12:00:00 GMT</pubDate>
+      <description>Zhaochen Liu, Limeng Qiao, Xiangxiang Chu, Lin Ma, Tingting Jiang. CVPR 2025. Nashville, TN, USA, June 2025, pp. 20254-20264</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
       <title>Seminar: Understanding Zero-Shot Adversarial Robustness for Large-Scale Models</title>
       <link>https://www.vie.group/presentation/</link>
       <guid isPermaLink="false">seminar:2024-04-07-zero-shot-adversarial-robustness</guid>
@@ -263,6 +353,24 @@
       <category>SAM</category>
     </item>
     <item>
+      <title>Publication: ACLNet: A Deep Learning Model for ACL Rupture Classification Combined with Bone Morphology</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:liu-2024-aclnet</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Chao Liu, Xueqing Yu, Dingyu Wang, Tingting Jiang. MICCAI 2024. Marrakech, Morocco, October 2024, pp. 57-67</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
+      <title>Publication: Amodal Segmentation for Laparoscopic Surgery Video Instruments</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:shi-2024-amodal-laparoscopic</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Ruohua Shi*, Zhaochen Liu*, Lingyu Duan, Tingting Jiang. ICSI 2024. Huangshan City, China, August 2024</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
       <title>Publication: BLADE: Box-Level Supervised Amodal Segmentation through Directed Expansion</title>
       <link>https://www.vie.group/publication/</link>
       <guid isPermaLink="false">publication:liu-2024-blade</guid>
@@ -272,6 +380,24 @@
       <category>conference</category>
       <category>amodal segmentation</category>
       <category>weak supervision</category>
+    </item>
+    <item>
+      <title>Publication: Causal-IQA: Towards the Generalization of Image Quality Assessment Based on Causal Inference</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:zhong-2024-causal-iqa</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Yan Zhong, Xingyu Wu, Li Zhang, Chenxi Yang, Tingting Jiang. ICML 2024. Vienna, Austria, July 2024, pp. 61747-61762</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
+      <title>Publication: Defense Against Adversarial Attacks on No-Reference Image Quality Models with Gradient Norm Regularization</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:liu-2024-defense-adversarial-attacks</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Yujia Liu*, Chenxi Yang*, Dingquan Li, Jianhao Ding, Tingting Jiang. CVPR 2024. Seattle, WA, USA, June 2024</description>
+      <category>publication</category>
+      <category>conference</category>
     </item>
     <item>
       <title>Publication: Evidential Uncertainty-guided Mitochondria Segmentation for 3D EM Images</title>
@@ -286,6 +412,24 @@
       <category>uncertainty</category>
     </item>
     <item>
+      <title>Publication: Exploring Vulnerabilities of No-Reference Image Quality Assessment Models: A Query-Based Black-Box Method</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:yang-2024-query-based-black-box</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Chenxi Yang, Yujia Liu, Dingquan Li, Tingting Jiang. IEEE Transactions on Circuits and Systems for Video Technology. Vol. 34, No. 12, pp. 12715-12729, December 2024</description>
+      <category>publication</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Publication: ShapeMamba-EM: Fine-Tuning Foundation Model with Local Shape Descriptors and Mamba Blocks for 3D EM Image Segmentation</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:shi-2024-shapemamba-em</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Ruohua Shi, Qiufan Pang, Lei Ma, Lingyu Duan, Tingting Jiang, Tiejun Huang. MICCAI 2024. Marrakech, Morocco, October 2024, pp. 731-741</description>
+      <category>publication</category>
+      <category>conference</category>
+    </item>
+    <item>
       <title>Publication: Understanding Zero-Shot Adversarial Robustness for Large-Scale Models</title>
       <link>https://www.vie.group/publication/</link>
       <guid isPermaLink="false">publication:liu-2024-robustness</guid>
@@ -295,6 +439,15 @@
       <category>conference</category>
       <category>robustness</category>
       <category>large-scale models</category>
+    </item>
+    <item>
+      <title>Publication: VIPNet: Combining Viewpoint Information and Shape Priors for Instant Multi-view 3D Reconstruction</title>
+      <link>https://www.vie.group/publication/</link>
+      <guid isPermaLink="false">publication:ye-2024-vipnet</guid>
+      <pubDate>Mon, 01 Jan 2024 12:00:00 GMT</pubDate>
+      <description>Weining Ye, Zhixuan Li, Tingting Jiang. ACCV 2024. Hanoi, Vietnam, December 2024, pp. 3379-3395</description>
+      <category>publication</category>
+      <category>conference</category>
     </item>
     <item>
       <title>News: Congratulations to Ruohua and Zhaochen for their papers being accepted by AAAI 2024!</title>
@@ -400,142 +553,6 @@
       <link>https://www.vie.group/presentation/</link>
       <guid isPermaLink="false">seminar:2023-09-22-ma-sam-modality-agnostic-sam-adaptation-for-3d-medical-image-segmentation</guid>
       <pubDate>Fri, 22 Sep 2023 12:00:00 GMT</pubDate>
-      <description>Ruohua Shi</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Segment and Track Anything</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-09-15-segment-and-track-anything</guid>
-      <pubDate>Fri, 15 Sep 2023 12:00:00 GMT</pubDate>
-      <description>Qiyue Li</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: MARS: Model-agnostic Biased Object Removal without Additional Supervision for Weakly-Supervised Semantic Segmentation</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-08-18-mars-model-agnostic-biased-object-removal-without-additional-supervision-for-wea</guid>
-      <pubDate>Fri, 18 Aug 2023 12:00:00 GMT</pubDate>
-      <description>Weining Ye</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-08-18-dreambooth-fine-tuning-text-to-image-diffusion-models-for-subject-driven-generat</guid>
-      <pubDate>Fri, 18 Aug 2023 12:00:00 GMT</pubDate>
-      <description>Chao Liu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>News: Congratulations to Zhixuan Li and Weining Ye for their paper &quot;MUVA: A New Large-Scale Benc...</title>
-      <link>https://www.vie.group/home/</link>
-      <guid isPermaLink="false">news:2023-07-18:2</guid>
-      <pubDate>Tue, 18 Jul 2023 12:00:00 GMT</pubDate>
-      <description>Congratulations to Zhixuan Li and Weining Ye for their paper &quot;MUVA: A New Large-Scale Benchmark for Multi-view Amodal Instance Segmentation in the Shopping Scenario&quot; being accepted by ICCV 2023!</description>
-      <category>news</category>
-    </item>
-    <item>
-      <title>Seminar: Blind image quality assessment based on progressive multi-task learning</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-07-14-blind-image-quality-assessment-based-on-progressive-multi-task-learning</guid>
-      <pubDate>Fri, 14 Jul 2023 12:00:00 GMT</pubDate>
-      <description>Yan Zhong</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Soft-Landing Strategy for Alleviating the Task Discrepancy Problem in Temporal Action Localization Tasks</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-07-14-soft-landing-strategy-for-alleviating-the-task-discrepancy-problem-in-temporal-a</guid>
-      <pubDate>Fri, 14 Jul 2023 12:00:00 GMT</pubDate>
-      <description>Yanfeng Yang</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: RSPrompter: Learning to Prompt for Remote Sensing Instance Segmentation based on Visual Foundation Model</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-07-06-rsprompter-learning-to-prompt-for-remote-sensing-instance-segmentation-based-on-</guid>
-      <pubDate>Thu, 06 Jul 2023 12:00:00 GMT</pubDate>
-      <description>Ruohua Shi</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: E-LPIPS: Robust Perceptual Image Similarity via Random Transformation Ensembles</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-06-30-e-lpips-robust-perceptual-image-similarity-via-random-transformation-ensembles</guid>
-      <pubDate>Fri, 30 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Chenxi Yang</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: SegGPT: Segmenting Everything In Context</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-06-30-seggpt-segmenting-everything-in-context</guid>
-      <pubDate>Fri, 30 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Zhaochen Liu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Volumetric memory network for interactive medical image segmentation</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-06-23-volumetric-memory-network-for-interactive-medical-image-segmentation</guid>
-      <pubDate>Fri, 23 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Chao Liu</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Semi-Supervised Authentically Distorted Image Quality Assessment with Consistency-Preserving Dual-Branch Convolutional Neural Network</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-06-16-semi-supervised-authentically-distorted-image-quality-assessment-with-consistenc</guid>
-      <pubDate>Fri, 16 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Yan Zhong</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: 3D Cinemagraphy from a Single Image</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-06-09-3d-cinemagraphy-from-a-single-image</guid>
-      <pubDate>Fri, 09 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Weining Ye</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Decomposed Cross-modal Distillation for RGB-based Temporal Action Detection</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-06-09-decomposed-cross-modal-distillation-for-rgb-based-temporal-action-detection</guid>
-      <pubDate>Fri, 09 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Yanfeng Yang</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>News: Congratulations to Ruohua for her paper &quot;PS-Net: Human perception-guided segmentation netw...</title>
-      <link>https://www.vie.group/home/</link>
-      <guid isPermaLink="false">news:2023-06-01:3</guid>
-      <pubDate>Thu, 01 Jun 2023 12:00:00 GMT</pubDate>
-      <description>Congratulations to Ruohua for her paper &quot;PS-Net: Human perception-guided segmentation network for EM cell membrane&quot; accepted by Bioinformatics!</description>
-      <category>news</category>
-    </item>
-    <item>
-      <title>Seminar: Perceptual Attacks of No-Reference Image Quality Models with Human-in-the-Loop</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-05-19-perceptual-attacks-of-no-reference-image-quality-models-with-human-in-the-loop</guid>
-      <pubDate>Fri, 19 May 2023 12:00:00 GMT</pubDate>
-      <description>Chenxi Yang</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Knowledge-Guided Blind Image Quality Assessment with Few Training Samples</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-05-12-knowledge-guided-blind-image-quality-assessment-with-few-training-samples</guid>
-      <pubDate>Fri, 12 May 2023 12:00:00 GMT</pubDate>
-      <description>Yingjian Song</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: PIDNet- A Real-time Semantic Segmentation Network Inspired by PID Controllers</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-04-28-pidnet-a-real-time-semantic-segmentation-network-inspired-by-pid-controllers</guid>
-      <pubDate>Fri, 28 Apr 2023 12:00:00 GMT</pubDate>
       <description>Ruohua Shi</description>
       <category>seminar</category>
     </item>
