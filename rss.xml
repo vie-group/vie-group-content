@@ -5,8 +5,24 @@
     <link>https://www.vie.group</link>
     <description>VIE focuses on computer vision and image/video quality assessment. Current topics include visual inference, visual quality evaluation, medical image analysis, amodal perception, action understanding, and robust learning.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://vie-group.github.io/vie-group-content/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Seminar: Motion-Centric Representation Alignment for Video Diffusion Models</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-12-04-motion-centric-representation-alignment-for-video-diffusion-models</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Xueqing Yu</description>
+      <category>seminar</category>
+    </item>
+    <item>
+      <title>Seminar: CRONOS: Continuous time reconstruction for 4D medical longitudinal series</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-11-30-cronos-continuous-time-reconstruction-for-4d-medical-longitudinal-series</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>李文静</description>
+      <category>seminar</category>
+    </item>
     <item>
       <title>Seminar: SurgVidLM: Towards Multi-grained Video Understanding with Large Language Model in Robot-assisted Surgery</title>
       <link>https://www.vie.group/presentation/</link>
@@ -14,6 +30,15 @@
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <description>Qiyue Li</description>
       <category>seminar</category>
+    </item>
+    <item>
+      <title>Seminar: Beyond Sparse Rewards: A New Benchmark and Structure-Aware Graph  Alignment for Micro-Drama Understanding</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-11-06-beyond-sparse-rewards-a-new-benchmark-and-structure-aware-graph-alignment-for-mi</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Shuyun Lu. Micro-dramas, characterized by ultra-short durations and hyper-dense storylines, pose unique challenges for video understanding that conventional benchmarks fail to address. To bridge this gap, we introduce M-Drama, the first large-scale bilingual benchmark for micro-drama comprehension, featuring over 35K instances across 9,138 clips. Furthermore, while reinforcement learning can enhance VLMs on complex narratives, existing reward metrics often suffer from sparse and superficial signals, failing to capture intricate character identities and temporal structures. We propose SAGA (Structure-Aware Graph Alignment), a novel graph-matching reward function that models narratives as heterogeneous graphs. SAGA computes dense, rigorous rewards via decoupled semantic triplet and structural temporal matching. Extensive experiments on Qwen3-VL-8B-Instruct demonstrate that SAGA outperforms existing baselines, delivering substantial improvements in open-ended accuracy and summary quality, while maintaining competitive out-of-domain generalization. Code is available at https://github.com/qyx1121/MDrama_SAGA.</description>
+      <category>seminar</category>
+      <category>Video Understanding</category>
     </item>
     <item>
       <title>Seminar: TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs</title>
@@ -529,30 +554,6 @@
       <guid isPermaLink="false">seminar:2023-09-22-ma-sam-modality-agnostic-sam-adaptation-for-3d-medical-image-segmentation</guid>
       <pubDate>Fri, 22 Sep 2023 12:00:00 GMT</pubDate>
       <description>Ruohua Shi</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Segment and Track Anything</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-09-15-segment-and-track-anything</guid>
-      <pubDate>Fri, 15 Sep 2023 12:00:00 GMT</pubDate>
-      <description>Qiyue Li</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: MARS: Model-agnostic Biased Object Removal without Additional Supervision for Weakly-Supervised Semantic Segmentation</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-08-18-mars-model-agnostic-biased-object-removal-without-additional-supervision-for-wea</guid>
-      <pubDate>Fri, 18 Aug 2023 12:00:00 GMT</pubDate>
-      <description>Weining Ye</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-08-18-dreambooth-fine-tuning-text-to-image-diffusion-models-for-subject-driven-generat</guid>
-      <pubDate>Fri, 18 Aug 2023 12:00:00 GMT</pubDate>
-      <description>Chao Liu</description>
       <category>seminar</category>
     </item>
   </channel>

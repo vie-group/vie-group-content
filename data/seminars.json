@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-04-motion-centric-representation-alignment-for-video-diffusion-models",
+    "date": "2026-12-04",
+    "speaker": "Xueqing Yu",
+    "title": "Motion-Centric Representation Alignment for Video Diffusion Models",
+    "abstract": "",
+    "links": {
+      "image": "assets/seminars/2026/2026-12-04-motion-centric-representation-alignment-for-video-diffusion-models/image.jpg",
+      "paper": "assets/seminars/2026/2026-12-04-motion-centric-representation-alignment-for-video-diffusion-models/paper.pdf",
+      "slides": "assets/seminars/2026/2026-12-04-motion-centric-representation-alignment-for-video-diffusion-models/slides.pptx"
+    },
+    "tags": [],
+    "source": {
+      "type": "github-issue",
+      "repository": "vie-group/vie-group-content",
+      "issueNumber": 67,
+      "issueUrl": "https://github.com/vie-group/vie-group-content/issues/67",
+      "author": "Neko-149"
+    }
+  },
+  {
+    "id": "2026-11-30-cronos-continuous-time-reconstruction-for-4d-medical-longitudinal-series",
+    "date": "2026-11-30",
+    "speaker": "李文静",
+    "title": "CRONOS: Continuous time reconstruction for 4D medical longitudinal series",
+    "abstract": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2512.16577",
+      "slides": "assets/seminars/2026/2026-11-30-cronos-continuous-time-reconstruction-for-4d-medical-longitudinal-series/slides.pptx",
+      "image": "assets/seminars/2026/2026-11-30-cronos-continuous-time-reconstruction-for-4d-medical-longitudinal-series/image.jpg"
+    },
+    "tags": [],
+    "source": {
+      "type": "github-issue",
+      "repository": "vie-group/vie-group-content",
+      "issueNumber": 62,
+      "issueUrl": "https://github.com/vie-group/vie-group-content/issues/62",
+      "author": "Hli-hue"
+    }
+  },
+  {
     "id": "2026-11-27-surgvidlm-towards-multi-grained-video-understanding-with-large-language-model-in",
     "date": "2026-11-27",
     "speaker": "Qiyue Li",
@@ -17,6 +57,28 @@
       "issueNumber": 51,
       "issueUrl": "https://github.com/vie-group/vie-group-content/issues/51",
       "author": "qiyue-hub"
+    }
+  },
+  {
+    "id": "2026-11-06-beyond-sparse-rewards-a-new-benchmark-and-structure-aware-graph-alignment-for-mi",
+    "date": "2026-11-06",
+    "speaker": "Shuyun Lu",
+    "title": "Beyond Sparse Rewards: A New Benchmark and Structure-Aware Graph  Alignment for Micro-Drama Understanding",
+    "abstract": "Micro-dramas, characterized by ultra-short durations and hyper-dense storylines, pose unique challenges for video understanding that conventional benchmarks fail to address. To bridge this gap, we introduce M-Drama, the first large-scale bilingual benchmark for micro-drama comprehension, featuring over 35K instances across 9,138 clips. Furthermore, while reinforcement learning can enhance VLMs on complex narratives, existing reward metrics often suffer from sparse and superficial signals, failing to capture intricate character identities and temporal structures. We propose SAGA (Structure-Aware Graph Alignment), a novel graph-matching reward function that models narratives as heterogeneous graphs. SAGA computes dense, rigorous rewards via decoupled semantic triplet and structural temporal matching. Extensive experiments on Qwen3-VL-8B-Instruct demonstrate that SAGA outperforms existing baselines, delivering substantial improvements in open-ended accuracy and summary quality, while maintaining competitive out-of-domain generalization. Code is available at https://github.com/qyx1121/MDrama_SAGA.",
+    "links": {
+      "paper": "https://arxiv.org/pdf/2609.07107",
+      "slides": "assets/seminars/2026/2026-11-06-beyond-sparse-rewards-a-new-benchmark-and-structure-aware-graph-alignment-for-mi/slides.pptx",
+      "image": "assets/seminars/2026/2026-11-06-beyond-sparse-rewards-a-new-benchmark-and-structure-aware-graph-alignment-for-mi/image.jpg"
+    },
+    "tags": [
+      "Video Understanding"
+    ],
+    "source": {
+      "type": "github-issue",
+      "repository": "vie-group/vie-group-content",
+      "issueNumber": 65,
+      "issueUrl": "https://github.com/vie-group/vie-group-content/issues/65",
+      "author": "Reborn986"
     }
   },
   {
