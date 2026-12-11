@@ -67,6 +67,56 @@
   ],
   "alumni": [
     {
+      "name": "Yan Zhong",
+      "email": "zhongyan at stu.pku.edu.cn",
+      "year": "2026",
+      "degree": "PhD",
+      "image": "media/image/ZY2_551Rvq0.jpg"
+    },
+    {
+      "name": "Chao Liu",
+      "email": "lchao at stu.pku.edu.cn",
+      "year": "2025",
+      "degree": "MS",
+      "image": "media/image/LC3_HoyrYYl.jpg"
+    },
+    {
+      "name": "Weining Ye",
+      "email": "YWNing at pku dot edu dot cn",
+      "year": "2025",
+      "degree": "MS",
+      "image": "media/image/YWN_wDrpRvt.jpg"
+    },
+    {
+      "name": "Ruohua Shi",
+      "email": "shiruohua at pku dot edu dot cn",
+      "year": "2025",
+      "degree": "PhD",
+      "image": "media/image/Ruohua_Shi_YYXZPMm.png",
+      "profileUrl": "media/page/ruohua_x14v64O_uMPdclW_1qdoFqr.html?logo=media/image/Ruohua_Shi_YYXZPMm.png"
+    },
+    {
+      "name": "Chenxi Yang",
+      "email": "yangchenxi at stu.pku.edu.cn",
+      "year": "2025",
+      "degree": "PhD",
+      "image": "media/image/微信图片_20210112153817_zoMVj4Z.jpg"
+    },
+    {
+      "name": "Yanfeng Yang",
+      "email": "yangyanfeng at pku.edu.cn",
+      "year": "2024",
+      "degree": "MS",
+      "image": "media/image/微信图片_20221027220821_zrcLmZz.jpg"
+    },
+    {
+      "name": "Zihao Liu",
+      "email": "lzh19961031 at pku.edu.cn",
+      "year": "2024",
+      "degree": "PhD",
+      "image": "media/image/微信图片_20191205134046_es24wY6_JXf59zH.png"
+    },
+    {
       "name": "Zhixuan Li",
       "email": "zhixuanli520 at gmail dot com",
       "year": "2023",
@@ -102,6 +152,18 @@
       "destination": "Post-doc, USYD"
     },
     {
+      "name": "Hongyu Wen",
+      "year": "2022",
+      "degree": "BS",
+      "destination": "Princeton University, Ph.D."
+    },
+    {
+      "name": "Xueying Jiang",
+      "year": "2022",
+      "degree": "BS",
+      "destination": "Nanyang Technological University, Ph.D."
+    },
+    {
       "name": "Fangqiu Yi",
       "email": "chinayi at pku dot edu dot cn",
       "year": "2021",
@@ -120,6 +182,18 @@
       "destination": "Peng Cheng Lab"
     },
     {
+      "name": "Haoning Wu",
+      "year": "2021",
+      "degree": "BS",
+      "destination": "Nanyang Technological University, Ph.D."
+    },
+    {
+      "name": "Shangchen Du",
+      "year": "2021",
+      "degree": "BS",
+      "destination": "University of California, San Diego, Master"
+    },
+    {
       "name": "Jiahe Li",
       "email": "jiaheli at pku dot edu dot cn",
       "year": "2020",
@@ -135,6 +209,24 @@
       "degree": "MS",
       "image": "media/image/WechatIMG2_U2OPZ2h.jpeg",
       "destination": "Shopee"
+    },
+    {
+      "name": "Yuwen Li",
+      "year": "2020",
+      "degree": "BS",
+      "destination": "National University of Singapore, Master"
+    },
+    {
+      "name": "Haitong Shi",
+      "year": "2020",
+      "degree": "BS",
+      "destination": "ETH Zurich, Master"
+    },
+    {
+      "name": "Shixun Wu",
+      "year": "2020",
+      "degree": "BS",
+      "destination": "Columbia University, Master"
     },
     {
       "name": "Xu Gao",
@@ -170,13 +262,14 @@
       "destination": "Microsoft -> Hulu"
     },
     {
-      "name": "Zhongqian Dong",
-      "year": "2011",
-      "degree": "BS"
+      "name": "Hangfeng He",
+      "year": "2017",
+      "degree": "BS",
+      "destination": "University of Pennsylvania, Ph.D. -> University of Rochester, Assistant Professor"
     },
     {
-      "name": "Wei Zhao",
-      "year": "2011",
+      "name": "Sixue Wang",
+      "year": "2017",
       "degree": "BS"
     },
     {
@@ -191,57 +284,14 @@
       "degree": "BS"
     },
     {
-      "name": "Hangfeng He",
-      "year": "2017",
-      "degree": "BS",
-      "destination": "University of Pennsylvania, Ph.D. -> University of Rochester, Assistant Professor"
-    },
-    {
-      "name": "Sixue Wang",
-      "year": "2017",
+      "name": "Zhongqian Dong",
+      "year": "2011",
       "degree": "BS"
     },
     {
-      "name": "Yuwen Li",
-      "year": "2020",
-      "degree": "BS",
-      "destination": "National University of Singapore, Master"
-    },
-    {
-      "name": "Haitong Shi",
-      "year": "2020",
-      "degree": "BS",
-      "destination": "ETH Zurich, Master"
-    },
-    {
-      "name": "Shixun Wu",
-      "year": "2020",
-      "degree": "BS",
-      "destination": "Columbia University, Master"
-    },
-    {
-      "name": "Haoning Wu",
-      "year": "2021",
-      "degree": "BS",
-      "destination": "Nanyang Technological University, Ph.D."
-    },
-    {
-      "name": "Shangchen Du",
-      "year": "2021",
-      "degree": "BS",
-      "destination": "University of California, San Diego, Master"
-    },
-    {
-      "name": "Hongyu Wen",
-      "year": "2022",
-      "degree": "BS",
-      "destination": "Princeton University, Ph.D."
-    },
-    {
-      "name": "Xueying Jiang",
-      "year": "2022",
-      "degree": "BS",
-      "destination": "Nanyang Technological University, Ph.D."
+      "name": "Wei Zhao",
+      "year": "2011",
+      "degree": "BS"
     },
     {
       "name": "Zhaoxiong Wang",
@@ -254,56 +304,6 @@
     {
       "name": "Yueyu Hu",
       "degree": "BS"
-    },
-    {
-      "name": "Yan Zhong",
-      "email": "zhongyan at stu.pku.edu.cn",
-      "year": "2026",
-      "degree": "PhD",
-      "image": "media/image/ZY2_551Rvq0.jpg"
-    },
-    {
-      "name": "Chao Liu",
-      "email": "lchao at stu.pku.edu.cn",
-      "year": "2025",
-      "degree": "MS",
-      "image": "media/image/LC3_HoyrYYl.jpg"
-    },
-    {
-      "name": "Weining Ye",
-      "email": "YWNing at pku dot edu dot cn",
-      "year": "2025",
-      "degree": "MS",
-      "image": "media/image/YWN_wDrpRvt.jpg"
-    },
-    {
-      "name": "Yanfeng Yang",
-      "email": "yangyanfeng at pku.edu.cn",
-      "year": "2024",
-      "degree": "MS",
-      "image": "media/image/微信图片_20221027220821_zrcLmZz.jpg"
-    },
-    {
-      "name": "Ruohua Shi",
-      "email": "shiruohua at pku dot edu dot cn",
-      "year": "2025",
-      "degree": "PhD",
-      "image": "media/image/Ruohua_Shi_YYXZPMm.png",
-      "profileUrl": "media/page/ruohua_x14v64O_uMPdclW_1qdoFqr.html?logo=media/image/Ruohua_Shi_YYXZPMm.png"
-    },
-    {
-      "name": "Chenxi Yang",
-      "email": "yangchenxi at stu.pku.edu.cn",
-      "year": "2025",
-      "degree": "PhD",
-      "image": "media/image/微信图片_20210112153817_zoMVj4Z.jpg"
-    },
-    {
-      "name": "Zihao Liu",
-      "email": "lzh19961031 at pku.edu.cn",
-      "year": "2024",
-      "degree": "PhD",
-      "image": "media/image/微信图片_20191205134046_es24wY6_JXf59zH.png"
     }
   ]
 }
