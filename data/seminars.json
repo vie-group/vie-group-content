@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-11-rethinking-knowledge-transfer-in-image-quality-assessment-a-perceptual-preferenc",
+    "date": "2026-12-11",
+    "speaker": "Lu Xianze",
+    "title": "Rethinking Knowledge Transfer in Image Quality Assessment: A Perceptual Preference Structure Alignment Perspective",
+    "abstract": "",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Rethinking_Knowledge_Transfer_in_Image_Quality_Assessment_A_Perceptual_Preference_CVPR_2026_paper.pdf",
+      "slides": "assets/seminars/2026/2026-12-11-rethinking-knowledge-transfer-in-image-quality-assessment-a-perceptual-preferenc/slides.pdf",
+      "image": "assets/seminars/2026/2026-12-11-rethinking-knowledge-transfer-in-image-quality-assessment-a-perceptual-preferenc/image.jpg"
+    },
+    "tags": [],
+    "source": {
+      "type": "github-issue",
+      "repository": "vie-group/vie-group-content",
+      "issueNumber": 78,
+      "issueUrl": "https://github.com/vie-group/vie-group-content/issues/78",
+      "author": "LUXIANZE"
+    }
+  },
+  {
     "id": "2026-12-10-reasoning-as-representation-rethinking-visual-reinforcement-learning-in-image-qu",
     "date": "2026-12-10",
     "speaker": "Gefei Chen",
