@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://vie-group.github.io/vie-group-content/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Seminar: AffordTissue: Dense Affordance Prediction for Tool-Action Specific Tissue Interaction</title>
+      <link>https://www.vie.group/presentation/</link>
+      <guid isPermaLink="false">seminar:2026-12-11-affordtissue-dense-affordance-prediction-for-tool-action-specific-tissue-interac</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Jiange Wang</description>
+      <category>seminar</category>
+    </item>
+    <item>
       <title>Seminar: Rethinking Knowledge Transfer in Image Quality Assessment: A Perceptual Preference Structure Alignment Perspective</title>
       <link>https://www.vie.group/presentation/</link>
       <guid isPermaLink="false">seminar:2026-12-11-rethinking-knowledge-transfer-in-image-quality-assessment-a-perceptual-preferenc</guid>
@@ -546,14 +554,6 @@
       <guid isPermaLink="false">seminar:2023-10-27-ddg-net-discriminability-driven-graph-network-forweakly-supervised-temporal-acti</guid>
       <pubDate>Fri, 27 Oct 2023 12:00:00 GMT</pubDate>
       <description>Qiyue Li</description>
-      <category>seminar</category>
-    </item>
-    <item>
-      <title>Seminar: Set-level Guidance Attack: Boosting Adversarial Transferability of Vision-Language Pre-training Models</title>
-      <link>https://www.vie.group/presentation/</link>
-      <guid isPermaLink="false">seminar:2023-10-27-set-level-guidance-attack-boosting-adversarial-transferability-of-vision-languag</guid>
-      <pubDate>Fri, 27 Oct 2023 12:00:00 GMT</pubDate>
-      <description>Chenxi Yang</description>
       <category>seminar</category>
     </item>
   </channel>
